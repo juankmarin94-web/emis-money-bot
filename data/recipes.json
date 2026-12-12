@@ -21,8 +21,13 @@
  "recetas": {
   "b1": {
    "n": "Huevos pericos con arepa",
-   "g": "desayuno",
+   "g": "desayunos",
    "min": 8,
+   "kcal": 515,
+   "p": 46,
+   "c": 40,
+   "f": 18,
+   "fib": 3,
    "ing": [
     [
      "Huevo entero",
@@ -49,34 +54,7 @@
      75
     ]
    ],
-   "kcal": 515,
-   "p": 46,
-   "c": 40,
-   "f": 18,
-   "fib": 3,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Al momento. Ocho minutos."
-   },
-   "condimentos": [
-    {
-     "n": "Sal",
-     "g": 1,
-     "m": "1 pizca"
-    },
-    {
-     "n": "Comino molido",
-     "g": 1,
-     "m": "½ cdta"
-    },
-    {
-     "n": "Espray de aceite",
-     "g": 1,
-     "m": "2 segundos"
-    }
-   ],
+   "esp": [],
    "pasos": [
     {
      "d": "sinfuego",
@@ -99,18 +77,46 @@
      "t": "Cottage al lado."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "otro",
     "texto": "Sartén",
     "aparatos": [
      "sarten"
     ]
+   },
+   "cond": [
+    {
+     "n": "Sal",
+     "g": 1,
+     "m": "1 pizca"
+    },
+    {
+     "n": "Comino molido",
+     "g": 1,
+     "m": "½ cdta"
+    },
+    {
+     "n": "Espray de aceite",
+     "g": 1,
+     "m": "2 segundos"
+    }
+   ],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Al momento. Ocho minutos."
    }
   },
   "b2": {
    "n": "Huevos revueltos con tostada y cottage",
-   "g": "desayuno",
+   "g": "desayunos",
    "min": 6,
+   "kcal": 542,
+   "p": 54,
+   "c": 33,
+   "f": 20,
+   "fib": 4,
    "ing": [
     [
      "Huevo entero",
@@ -133,34 +139,7 @@
      75
     ]
    ],
-   "kcal": 542,
-   "p": 54,
-   "c": 33,
-   "f": 20,
-   "fib": 4,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Seis minutos. El más rápido con huevo."
-   },
-   "condimentos": [
-    {
-     "n": "Sal",
-     "g": 1,
-     "m": "1 pizca"
-    },
-    {
-     "n": "Pimienta negra",
-     "g": 0.5,
-     "m": "al gusto"
-    },
-    {
-     "n": "Espray de aceite",
-     "g": 1,
-     "m": "2 segundos"
-    }
-   ],
+   "esp": [],
    "pasos": [
     {
      "d": "tostadora",
@@ -179,23 +158,51 @@
      "t": "Sobre la tostada, con el cottage y el tomate en rodajas al lado."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "otro",
     "texto": "Tostadora + Sartén",
     "aparatos": [
      "tostadora",
      "sarten"
     ]
+   },
+   "cond": [
+    {
+     "n": "Sal",
+     "g": 1,
+     "m": "1 pizca"
+    },
+    {
+     "n": "Pimienta negra",
+     "g": 0.5,
+     "m": "al gusto"
+    },
+    {
+     "n": "Espray de aceite",
+     "g": 1,
+     "m": "2 segundos"
+    }
+   ],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Seis minutos. El más rápido con huevo."
    }
   },
   "b3": {
    "n": "Arepa con huevo frito y queso",
-   "g": "desayuno",
+   "g": "desayunos",
    "min": 7,
+   "kcal": 388,
+   "p": 31,
+   "c": 17,
+   "f": 22,
+   "fib": 3,
    "ing": [
     [
      "Arepa Sary con queso",
-     60
+     40
     ],
     [
      "Huevo entero",
@@ -207,36 +214,14 @@
     ],
     [
      "Queso cheddar light",
-     25
+     20
     ],
     [
      "Aguacate",
-     40
+     30
     ]
    ],
-   "kcal": 466,
-   "p": 34,
-   "c": 25,
-   "f": 26,
-   "fib": 4,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Siete minutos, sin amasar nada."
-   },
-   "condimentos": [
-    {
-     "n": "Sal",
-     "g": 1,
-     "m": "1 pizca"
-    },
-    {
-     "n": "Espray de aceite",
-     "g": 1,
-     "m": "2 segundos"
-    }
-   ],
+   "esp": [],
    "pasos": [
     {
      "d": "sarten",
@@ -251,22 +236,45 @@
      "t": "Queso rallado encima del huevo caliente para que se derrita, aguacate al lado."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "otro",
     "texto": "Sartén",
     "aparatos": [
      "sarten"
     ]
+   },
+   "cond": [
+    {
+     "n": "Sal",
+     "g": 1,
+     "m": "1 pizca"
+    },
+    {
+     "n": "Espray de aceite",
+     "g": 1,
+     "m": "2 segundos"
+    }
+   ],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Siete minutos, sin amasar nada."
    }
   },
   "b4": {
    "n": "Overnight oats",
-   "g": "desayuno",
+   "g": "desayunos",
    "min": 3,
+   "kcal": 434,
+   "p": 46,
+   "c": 40,
+   "f": 9,
+   "fib": 9,
    "ing": [
     [
      "Avena en hojuelas",
-     45
+     30
     ],
     [
      "Yogurt griego casero",
@@ -282,27 +290,10 @@
     ],
     [
      "Mantequilla de maní",
-     10
+     5
     ]
    ],
-   "kcal": 521,
-   "p": 49,
-   "c": 50,
-   "f": 12,
-   "fib": 11,
-   "tanda": {
-    "max_porciones": 4,
-    "nevera_dias": 4,
-    "congela": false,
-    "nota": "Cuatro frascos el domingo y cuatro desayunos resueltos."
-   },
-   "condimentos": [
-    {
-     "n": "Canela",
-     "g": 1,
-     "m": "½ cdta"
-    }
-   ],
+   "esp": [],
    "pasos": [
     {
      "d": "nevera",
@@ -317,18 +308,36 @@
      "t": "Berries encima en la mañana. Cero cocina."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "nada",
     "texto": "Sin fuego",
     "aparatos": [
      "sinfuego"
     ]
+   },
+   "cond": [
+    {
+     "n": "Canela",
+     "g": 1,
+     "m": "½ cdta"
+    }
+   ],
+   "tanda": {
+    "max_porciones": 4,
+    "nevera_dias": 4,
+    "congela": false,
+    "nota": "Cuatro frascos el domingo y cuatro desayunos resueltos."
    }
   },
   "b5": {
    "n": "Yogur griego con granola y berries",
-   "g": "desayuno",
+   "g": "desayunos",
    "min": 2,
+   "kcal": 452,
+   "p": 47,
+   "c": 44,
+   "f": 8,
+   "fib": 8,
    "ing": [
     [
      "Yogurt griego casero",
@@ -340,31 +349,14 @@
     ],
     [
      "Granola",
-     40
+     30
     ],
     [
      "Berries congelados",
      95
     ]
    ],
-   "kcal": 497,
-   "p": 48,
-   "c": 51,
-   "f": 9,
-   "fib": 9,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Dos minutos, cero cocina."
-   },
-   "condimentos": [
-    {
-     "n": "Canela",
-     "g": 1,
-     "m": "½ cdta"
-    }
-   ],
+   "esp": [],
    "pasos": [
     {
      "d": "sinfuego",
@@ -375,18 +367,36 @@
      "t": "Berries encima y la granola de última, o se ablanda. Dos minutos."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "nada",
     "texto": "Sin fuego",
     "aparatos": [
      "sinfuego"
     ]
+   },
+   "cond": [
+    {
+     "n": "Canela",
+     "g": 1,
+     "m": "½ cdta"
+    }
+   ],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Dos minutos, cero cocina."
    }
   },
   "b6": {
    "n": "Weet-Bix con leche y batido",
-   "g": "desayuno",
+   "g": "desayunos",
    "min": 3,
+   "kcal": 456,
+   "p": 37,
+   "c": 68,
+   "f": 4,
+   "fib": 10,
    "ing": [
     [
      "Weet-Bix",
@@ -402,27 +412,10 @@
     ],
     [
      "Banana",
-     95
+     70
     ]
    ],
-   "kcal": 478,
-   "p": 37,
-   "c": 73,
-   "f": 4,
-   "fib": 11,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Tres minutos."
-   },
-   "condimentos": [
-    {
-     "n": "Canela",
-     "g": 1,
-     "m": "½ cdta"
-    }
-   ],
+   "esp": [],
    "pasos": [
     {
      "d": "sinfuego",
@@ -433,18 +426,36 @@
      "t": "El batido aparte: proteína en 300 ml de agua. El cereal solo te deja en 12 g de proteína; el batido es lo que lo salva."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "nada",
     "texto": "Sin fuego",
     "aparatos": [
      "sinfuego"
     ]
+   },
+   "cond": [
+    {
+     "n": "Canela",
+     "g": 1,
+     "m": "½ cdta"
+    }
+   ],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Tres minutos."
    }
   },
   "b7": {
    "n": "Calentado paisa",
-   "g": "desayuno",
+   "g": "desayunos",
    "min": 8,
+   "kcal": 477,
+   "p": 38,
+   "c": 35,
+   "f": 19,
+   "fib": 8,
    "ing": [
     [
      "Huevo entero",
@@ -468,37 +479,10 @@
     ],
     [
      "Aguacate",
-     30
+     20
     ]
    ],
-   "kcal": 493,
-   "p": 38,
-   "c": 36,
-   "f": 20,
-   "fib": 9,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Solo existe si el domingo dejaste arroz y frijol hechos."
-   },
-   "condimentos": [
-    {
-     "n": "Sal",
-     "g": 1,
-     "m": "1 pizca"
-    },
-    {
-     "n": "Comino molido",
-     "g": 1,
-     "m": "½ cdta"
-    },
-    {
-     "n": "Espray de aceite",
-     "g": 1,
-     "m": "2 segundos"
-    }
-   ],
+   "esp": [],
    "pasos": [
     {
      "d": "sarten",
@@ -517,18 +501,46 @@
      "t": "Aguacate al lado."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "otro",
     "texto": "Sartén",
     "aparatos": [
      "sarten"
     ]
+   },
+   "cond": [
+    {
+     "n": "Sal",
+     "g": 1,
+     "m": "1 pizca"
+    },
+    {
+     "n": "Comino molido",
+     "g": 1,
+     "m": "½ cdta"
+    },
+    {
+     "n": "Espray de aceite",
+     "g": 1,
+     "m": "2 segundos"
+    }
+   ],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Solo existe si el domingo dejaste arroz y frijol hechos."
    }
   },
   "b8": {
    "n": "Huevos duros con tostada y aguacate",
-   "g": "desayuno",
+   "g": "desayunos",
    "min": 5,
+   "kcal": 528,
+   "p": 38,
+   "c": 36,
+   "f": 25,
+   "fib": 7,
    "ing": [
     [
      "Huevo entero",
@@ -540,7 +552,7 @@
     ],
     [
      "Aguacate",
-     55
+     40
     ],
     [
      "Cottage alto en proteína",
@@ -551,18 +563,29 @@
      75
     ]
    ],
-   "kcal": 552,
-   "p": 39,
-   "c": 37,
-   "f": 28,
-   "fib": 8,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Cinco minutos y no se prende nada."
+   "esp": [],
+   "pasos": [
+    {
+     "d": "nevera",
+     "t": "Los huevos ya están: salieron de la olla el domingo. Pélalos."
+    },
+    {
+     "d": "tostadora",
+     "t": "El pan al tostador."
+    },
+    {
+     "d": "sinfuego",
+     "t": "Aguacate machacado con sal, limón y pimienta sobre la tostada. Tomate y cottage al lado."
+    }
+   ],
+   "coc": {
+    "donde": "otro",
+    "texto": "Tostadora",
+    "aparatos": [
+     "tostadora"
+    ]
    },
-   "condimentos": [
+   "cond": [
     {
      "n": "Sal",
      "g": 1,
@@ -579,615 +602,393 @@
      "m": "unas gotas"
     }
    ],
-   "pasos": [
-    {
-     "d": "nevera",
-     "t": "Los huevos ya están: salieron de la olla el domingo. Pélalos."
-    },
-    {
-     "d": "tostadora",
-     "t": "El pan al tostador."
-    },
-    {
-     "d": "sinfuego",
-     "t": "Aguacate machacado con sal, limón y pimienta sobre la tostada. Tomate y cottage al lado."
-    }
-   ],
-   "coccion": {
-    "donde": "otro",
-    "texto": "Tostadora",
-    "aparatos": [
-     "tostadora"
-    ]
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Cinco minutos y no se prende nada."
    }
   },
   "l1": {
-   "n": "Garbanzos guisados con arroz",
-   "g": "almuerzo",
-   "min": 20,
-   "ing": [
-    [
-     "Garbanzos de lata",
-     190
-    ],
-    [
-     "Passata de tomate",
-     120
-    ],
-    [
-     "Cebolla",
-     65
-    ],
-    [
-     "Pimentón",
-     65
-    ],
-    [
-     "Arroz basmati crudo",
-     30
-    ],
-    [
-     "Caldo Campbell's",
-     40
-    ],
-    [
-     "Cottage alto en proteína",
-     95
-    ],
-    [
-     "Aceite de oliva",
-     5
-    ]
-   ],
-   "kcal": 553,
-   "p": 31,
-   "c": 75,
-   "f": 13,
-   "fib": 16,
-   "tanda": {
-    "max_porciones": 4,
-    "nevera_dias": 4,
-    "congela": true,
-    "nota": "Mejora al día siguiente. El arroz y el cottage aparte."
-   },
-   "condimentos": [
-    {
-     "n": "Ajo",
-     "g": 6,
-     "m": "2 dientes"
-    },
-    {
-     "n": "Comino molido",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Paprika",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Laurel",
-     "g": 0.2,
-     "m": "1 hoja"
-    },
-    {
-     "n": "Sal",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Cilantro fresco",
-     "g": 5,
-     "m": "1 puñado"
-    }
-   ],
-   "pasos": [
-    {
-     "d": "olla",
-     "t": "OLLA en Sauté/sear high con el aceite: cebolla y pimentón picados, 6 min."
-    },
-    {
-     "d": "olla",
-     "t": "Ajo, comino y paprika, 45 segundos. Passata y laurel, 3 min."
-    },
-    {
-     "d": "olla",
-     "t": "Garbanzos escurridos y 100 ml de agua. Machaca un tercio con el tenedor: espesa sin harina."
-    },
-    {
-     "d": "olla",
-     "t": "Tapa. Pressure cook 8 min. Cuando termine NO sueltes la presión: espera a que baje sola."
-    },
-    {
-     "d": "olla",
-     "t": "El arroz aparte: 1 taza de arroz por 1¼ de caldo, Pressure cook 5 min."
-    },
-    {
-     "d": "sinfuego",
-     "t": "Cottage y cilantro al servir."
-    }
-   ],
-   "coccion": {
-    "donde": "olla",
-    "texto": "Olla",
-    "aparatos": [
-     "olla"
-    ]
-   }
-  },
-  "l2": {
-   "n": "Lentejas guisadas",
-   "g": "almuerzo",
-   "min": 20,
-   "ing": [
-    [
-     "Lentejas cafés secas",
-     55
-    ],
-    [
-     "Passata de tomate",
-     100
-    ],
-    [
-     "Cebolla",
-     55
-    ],
-    [
-     "Zanahoria",
-     55
-    ],
-    [
-     "Caldo Campbell's",
-     280
-    ],
-    [
-     "Arroz basmati crudo",
-     25
-    ],
-    [
-     "Cottage alto en proteína",
-     120
-    ],
-    [
-     "Aceite de oliva",
-     5
-    ]
-   ],
-   "kcal": 523,
-   "p": 34,
-   "c": 66,
-   "f": 9,
-   "fib": 10,
-   "tanda": {
-    "max_porciones": 4,
-    "nevera_dias": 4,
-    "congela": true,
-    "nota": "El clásico. Congela bien y espesa en la nevera: afloja con caldo."
-   },
-   "condimentos": [
-    {
-     "n": "Ajo",
-     "g": 6,
-     "m": "2 dientes"
-    },
-    {
-     "n": "Comino molido",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Color / achiote",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Laurel",
-     "g": 0.2,
-     "m": "1 hoja"
-    },
-    {
-     "n": "Sal",
-     "g": 2,
-     "m": "1 cdta"
-    }
-   ],
-   "pasos": [
-    {
-     "d": "olla",
-     "t": "OLLA en Sauté/sear high con el aceite: cebolla y zanahoria en cubos, 6 min."
-    },
-    {
-     "d": "olla",
-     "t": "Ajo, comino y color, 45 segundos. Passata 3 min."
-    },
-    {
-     "d": "olla",
-     "t": "Lentejas, caldo y laurel. Pressure cook 9 min, deja que la presión baje sola."
-    },
-    {
-     "d": "olla",
-     "t": "Arroz aparte, Pressure cook 5 min."
-    },
-    {
-     "d": "sinfuego",
-     "t": "Cottage batido al servir."
-    }
-   ],
-   "coccion": {
-    "donde": "olla",
-    "texto": "Olla",
-    "aparatos": [
-     "olla"
-    ]
-   }
-  },
-  "l3": {
-   "n": "Chili mexicano",
-   "g": "almuerzo",
-   "min": 20,
+   "n": "Chili de frijoles",
+   "g": "almuerzos",
+   "min": 12,
    "ing": [
     [
      "Carne vegetal molida",
      120
     ],
     [
-     "Frijol rojo de lata",
-     120
-    ],
-    [
      "Frijoles negros de lata",
-     80
+     150
     ],
     [
-     "Passata de tomate",
-     140
+     "Frijol rojo de lata",
+     150
     ],
     [
-     "Pimentón",
-     80
+     "Salsa mild",
+     60
     ],
     [
-     "Cebolla",
-     55
+     "Cebolla y pimentón congelados",
+     100
     ],
     [
-     "Maíz tierno",
-     50
-    ],
-    [
-     "Cottage alto en proteína",
-     95
-    ],
-    [
-     "Aguacate",
-     30
-    ],
-    [
-     "Aceite de oliva",
-     5
+     "Queso cheddar light",
+     10
     ]
    ],
-   "kcal": 707,
-   "p": 52,
-   "c": 74,
-   "f": 20,
-   "fib": 24,
-   "tanda": {
-    "max_porciones": 4,
-    "nevera_dias": 5,
-    "congela": true,
-    "nota": "El que mejor congela. Haz 4 y guarda 2."
-   },
-   "condimentos": [
+   "pasos": [
     {
-     "n": "Ajo",
-     "g": 6,
-     "m": "2 dientes"
+     "d": "olla",
+     "t": "OLLA: la carne vegetal, los frijoles negros y los rojos escurridos, la salsa y la mezcla congelada de cebolla y pimentón. Todo crudo, todo junto, sin dorar nada."
     },
+    {
+     "d": "olla",
+     "t": "OLLA en Pressure cook 8 min. Deja que la presión baje sola mientras haces otra cosa."
+    },
+    {
+     "d": "sinfuego",
+     "t": "El queso cheddar rallado encima AL SERVIR, no dentro de la olla."
+    }
+   ],
+   "cond": [
     {
      "n": "Comino molido",
      "g": 3,
      "m": "1½ cdta"
     },
     {
-     "n": "Paprika ahumada",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Chili en polvo",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Orégano seco",
-     "g": 1,
-     "m": "½ cdta"
-    },
-    {
      "n": "Sal",
      "g": 2,
      "m": "1 cdta"
-    },
-    {
-     "n": "Cilantro fresco",
-     "g": 5,
-     "m": "1 puñado"
-    },
-    {
-     "n": "Limón",
-     "g": 10,
-     "m": "½ limón"
     }
    ],
-   "pasos": [
-    {
-     "d": "olla",
-     "t": "OLLA en Sauté/sear high con el aceite: la carne vegetal 5 min sin moverla mucho, hasta que tueste."
-    },
-    {
-     "d": "olla",
-     "t": "Cebolla y pimentón 5 min. Ajo, comino, paprika ahumada, chili y orégano, 45 segundos."
-    },
-    {
-     "d": "olla",
-     "t": "Passata, los frijoles escurridos y el maíz. Pressure cook 10 min, la presión baja sola."
-    },
-    {
-     "d": "sinfuego",
-     "t": "Cottage, aguacate, cilantro y limón al servir."
-    }
-   ],
-   "coccion": {
+   "coc": {
     "donde": "olla",
     "texto": "Olla",
     "aparatos": [
      "olla"
     ]
-   }
+   },
+   "tanda": {
+    "max_porciones": 4,
+    "nevera_dias": 5,
+    "congela": true,
+    "nota": "El que mejor congela. Haz 4 y guarda 2."
+   },
+   "kcal": 580,
+   "p": 47,
+   "c": 66,
+   "f": 9,
+   "fib": 26,
+   "esp": []
   },
-  "l4": {
-   "n": "Arroz mexicano con frijoles",
-   "g": "almuerzo",
-   "min": 18,
+  "l2": {
+   "n": "Garbanzos al curry",
+   "g": "almuerzos",
+   "min": 10,
    "ing": [
     [
-     "Arroz basmati crudo",
-     45
+     "Garbanzos de lata",
+     200
     ],
     [
-     "Frijoles negros de lata",
-     140
-    ],
-    [
-     "Passata de tomate",
-     95
-    ],
-    [
-     "Caldo Campbell's",
-     140
-    ],
-    [
-     "Pimentón",
-     65
-    ],
-    [
-     "Cebolla",
-     50
-    ],
-    [
-     "Maíz tierno",
-     50
-    ],
-    [
-     "Cottage alto en proteína",
+     "Tofu firme",
      120
     ],
     [
-     "Aguacate",
-     30
+     "Leche de coco light",
+     40
     ],
     [
-     "Limón",
-     10
+     "Pasta de curry rojo",
+     25
     ],
     [
-     "Aceite de oliva",
-     5
+     "Espinaca congelada",
+     100
+    ],
+    [
+     "Arroz precocido en bolsa",
+     35
     ]
    ],
-   "kcal": 649,
-   "p": 35,
-   "c": 91,
-   "f": 15,
-   "fib": 18,
+   "pasos": [
+    {
+     "d": "olla",
+     "t": "OLLA: garbanzos escurridos, tofu en cubos, leche de coco, pasta de curry y espinaca congelada. Todo junto, sin sofreír."
+    },
+    {
+     "d": "olla",
+     "t": "OLLA en Pressure cook 6 min, liberación rápida."
+    },
+    {
+     "d": "micro",
+     "t": "El arroz de bolsa en el MICROONDAS 90 segundos, al servir."
+    }
+   ],
+   "cond": [
+    {
+     "n": "Sal",
+     "g": 2,
+     "m": "1 cdta"
+    }
+   ],
+   "coc": {
+    "donde": "olla",
+    "texto": "Olla + Microondas",
+    "aparatos": [
+     "olla",
+     "micro"
+    ]
+   },
    "tanda": {
     "max_porciones": 4,
-    "nevera_dias": 3,
-    "congela": false,
-    "nota": "El arroz aguanta 3 días. Enfríalo rápido y a la nevera."
+    "nevera_dias": 4,
+    "congela": true,
+    "nota": "La espinaca congelada suelta agua: queda más caldoso el segundo día."
    },
-   "condimentos": [
+   "kcal": 555,
+   "p": 37,
+   "c": 52,
+   "f": 20,
+   "fib": 17,
+   "esp": []
+  },
+  "l3": {
+   "n": "Lentejas guisadas con arroz",
+   "g": "almuerzos",
+   "min": 10,
+   "ing": [
+    [
+     "Lentejas de lata",
+     300
+    ],
+    [
+     "Passata de tomate",
+     60
+    ],
+    [
+     "Cebolla y pimentón congelados",
+     100
+    ],
+    [
+     "Carne vegetal molida",
+     130
+    ],
+    [
+     "Arroz precocido en bolsa",
+     55
+    ]
+   ],
+   "pasos": [
     {
-     "n": "Ajo",
-     "g": 6,
-     "m": "2 dientes"
+     "d": "olla",
+     "t": "OLLA: lentejas escurridas, passata, la mezcla congelada de cebolla y pimentón y la carne vegetal. Todo crudo, todo junto."
     },
+    {
+     "d": "olla",
+     "t": "OLLA en Pressure cook 6 min. Las lentejas de lata ya están cocidas: esto es solo para que agarre sabor."
+    },
+    {
+     "d": "micro",
+     "t": "El arroz de bolsa en el MICROONDAS 90 segundos, al servir."
+    }
+   ],
+   "cond": [
     {
      "n": "Comino molido",
      "g": 2,
      "m": "1 cdta"
     },
     {
-     "n": "Paprika",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
      "n": "Sal",
      "g": 2,
      "m": "1 cdta"
-    },
-    {
-     "n": "Cilantro fresco",
-     "g": 5,
-     "m": "1 puñado"
     }
+   ],
+   "coc": {
+    "donde": "olla",
+    "texto": "Olla + Microondas",
+    "aparatos": [
+     "olla",
+     "micro"
+    ]
+   },
+   "tanda": {
+    "max_porciones": 4,
+    "nevera_dias": 5,
+    "congela": true,
+    "nota": "Guarda el arroz aparte o se pone blando."
+   },
+   "kcal": 615,
+   "p": 48,
+   "c": 74,
+   "f": 8,
+   "fib": 19,
+   "esp": []
+  },
+  "l4": {
+   "n": "Pasta boloñesa de una olla",
+   "g": "almuerzos",
+   "min": 12,
+   "ing": [
+    [
+     "Pasta cruda",
+     35
+    ],
+    [
+     "Dolmio",
+     80
+    ],
+    [
+     "Carne vegetal molida",
+     175
+    ],
+    [
+     "Cebolla y pimentón congelados",
+     80
+    ],
+    [
+     "Parmesano",
+     5
+    ]
    ],
    "pasos": [
     {
      "d": "olla",
-     "t": "OLLA en Sauté/sear high con el aceite: cebolla y pimentón 5 min. Ajo, comino y paprika, 45 s."
+     "t": "OLLA: la pasta cruda, el frasco de Dolmio, la carne vegetal y la mezcla congelada de cebolla y pimentón. Agua hasta apenas cubrir la pasta."
     },
     {
      "d": "olla",
-     "t": "El arroz 1 min, hasta que los granos se vean vidriosos. Passata y caldo (1 taza de arroz por 1¼ de líquido)."
-    },
-    {
-     "d": "olla",
-     "t": "El maíz encima SIN revolver. Pressure cook 5 min, la presión baja sola 10 min."
-    },
-    {
-     "d": "olla",
-     "t": "Suelta con tenedor. Los frijoles escurridos por encima, con el calor que queda."
+     "t": "OLLA en Pressure cook 5 min, liberación rápida. La pasta se cuece dentro de la salsa: no se escurre nada."
     },
     {
      "d": "sinfuego",
-     "t": "Cottage, aguacate, cilantro y limón. Un plato, una olla."
+     "t": "Parmesano AL SERVIR."
     }
    ],
-   "coccion": {
-    "donde": "olla",
-    "texto": "Olla",
-    "aparatos": [
-     "olla"
-    ]
-   }
-  },
-  "l5": {
-   "n": "Pasta con bolognesa de carne vegetal",
-   "g": "almuerzo",
-   "min": 25,
-   "ing": [
-    [
-     "Carne vegetal molida",
-     120
-    ],
-    [
-     "Pasta cruda",
-     50
-    ],
-    [
-     "Passata de tomate",
-     160
-    ],
-    [
-     "Pasta de tomate",
-     25
-    ],
-    [
-     "Cebolla",
-     50
-    ],
-    [
-     "Zanahoria",
-     40
-    ],
-    [
-     "Parmesano",
-     15
-    ],
-    [
-     "Aceite de oliva",
-     5
-    ]
-   ],
-   "kcal": 557,
-   "p": 36,
-   "c": 64,
-   "f": 16,
-   "fib": 10,
-   "tanda": {
-    "max_porciones": 4,
-    "nevera_dias": 4,
-    "congela": true,
-    "nota": "La salsa congela perfecto. La pasta siempre al momento."
-   },
-   "condimentos": [
+   "cond": [
     {
-     "n": "Ajo",
-     "g": 3,
-     "m": "1 diente"
-    },
-    {
-     "n": "Laurel",
-     "g": 0.2,
-     "m": "1 hoja"
+     "n": "Sal",
+     "g": 2,
+     "m": "1 cdta"
     },
     {
      "n": "Orégano seco",
      "g": 1,
      "m": "½ cdta"
-    },
-    {
-     "n": "Sal",
-     "g": 3,
-     "m": "1½ cdta, la pasta también se sala"
-    },
-    {
-     "n": "Pimienta negra",
-     "g": 0.5,
-     "m": "al gusto"
     }
+   ],
+   "coc": {
+    "donde": "olla",
+    "texto": "Olla",
+    "aparatos": [
+     "olla"
+    ]
+   },
+   "tanda": {
+    "max_porciones": 2,
+    "nevera_dias": 3,
+    "congela": false,
+    "nota": "La pasta no aguanta cuatro días: máximo 2 porciones."
+   },
+   "kcal": 445,
+   "p": 38,
+   "c": 47,
+   "f": 10,
+   "fib": 9,
+   "esp": []
+  },
+  "l5": {
+   "n": "Arroz mexicano con frijoles",
+   "g": "almuerzos",
+   "min": 4,
+   "ing": [
+    [
+     "Arroz precocido en bolsa",
+     55
+    ],
+    [
+     "Frijoles negros de lata",
+     200
+    ],
+    [
+     "Salsa mild",
+     50
+    ],
+    [
+     "Maíz tierno",
+     25
+    ],
+    [
+     "Cottage alto en proteína",
+     170
+    ],
+    [
+     "Queso cheddar light",
+     10
+    ]
    ],
    "pasos": [
     {
-     "d": "olla",
-     "t": "OLLA en Sauté/sear high con el aceite: cebolla y zanahoria picadas finas, 6 min."
+     "d": "micro",
+     "t": "MICROONDAS: el arroz de bolsa 90 segundos."
     },
     {
-     "d": "olla",
-     "t": "La carne vegetal 5 min hasta que tueste. La pasta de tomate 2 min: tostarla da el color oscuro."
-    },
-    {
-     "d": "olla",
-     "t": "Passata, laurel y orégano. Pressure cook 10 min, la presión baja sola."
-    },
-    {
-     "d": "estufa",
-     "t": "La pasta aparte en agua hirviendo con sal, al dente."
+     "d": "micro",
+     "t": "MICROONDAS: encima los frijoles escurridos, la salsa y el maíz. Otros 2 min."
     },
     {
      "d": "sinfuego",
-     "t": "Parmesano rallado al final."
+     "t": "Cottage y queso encima AL SERVIR. Sin olla, sin sartén, sin lavar nada."
     }
    ],
-   "coccion": {
-    "donde": "olla",
-    "texto": "Olla + Estufa",
+   "cond": [
+    {
+     "n": "Sal",
+     "g": 1,
+     "m": "1 pizca"
+    }
+   ],
+   "coc": {
+    "donde": "micro",
+    "texto": "Microondas",
     "aparatos": [
-     "olla",
-     "estufa"
+     "micro"
     ]
-   }
+   },
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Cuatro minutos: no vale la pena hacerlo en tanda."
+   },
+   "kcal": 530,
+   "p": 42,
+   "c": 64,
+   "f": 8,
+   "fib": 16,
+   "esp": []
   },
   "l6": {
    "n": "Lasaña de olla",
-   "g": "almuerzo",
-   "min": 40,
+   "g": "almuerzos",
+   "min": 30,
    "ing": [
     [
-     "Carne vegetal molida",
-     120
-    ],
-    [
      "Pasta cruda",
-     45
+     60
     ],
     [
-     "Passata de tomate",
-     180
+     "Dolmio",
+     160
+    ],
+    [
+     "Carne vegetal molida",
+     150
     ],
     [
      "Ricotta light",
@@ -1195,100 +996,71 @@
     ],
     [
      "Mozzarella light",
-     30
-    ],
-    [
-     "Cebolla",
-     50
-    ],
-    [
-     "Espinaca",
-     80
-    ],
-    [
-     "Aceite de oliva",
-     5
+     35
     ]
    ],
-   "kcal": 654,
-   "p": 48,
-   "c": 60,
-   "f": 23,
-   "fib": 10,
-   "tanda": {
-    "max_porciones": 4,
-    "nevera_dias": 4,
-    "congela": true,
-    "nota": "Cuarenta minutos pero casi todos desatendidos, y rinde 4. Es plato de domingo."
-   },
-   "condimentos": [
+   "pasos": [
     {
-     "n": "Ajo",
-     "g": 6,
-     "m": "2 dientes"
+     "d": "olla",
+     "t": "OLLA: mezcla la carne vegetal con el Dolmio en el fondo, en frío."
     },
     {
-     "n": "Orégano seco",
-     "g": 2,
-     "m": "1 cdta"
+     "d": "olla",
+     "t": "Encima la pasta en capas partida a la mano, luego la ricotta a cucharadas y la mozzarella."
     },
+    {
+     "d": "olla",
+     "t": "OLLA en Pressure cook 12 min, liberación natural 10 min. No destapes antes o queda aguada."
+    }
+   ],
+   "cond": [
     {
      "n": "Sal",
      "g": 2,
      "m": "1 cdta"
     },
     {
-     "n": "Pimienta negra",
-     "g": 0.5,
-     "m": "al gusto"
+     "n": "Orégano seco",
+     "g": 1,
+     "m": "½ cdta"
     }
    ],
-   "pasos": [
-    {
-     "d": "olla",
-     "t": "OLLA en Sauté/sear high con el aceite: cebolla 4 min, la carne vegetal 5 min hasta que tueste."
-    },
-    {
-     "d": "olla",
-     "t": "Ajo y orégano 45 s, passata 5 min. Saca la mitad de la salsa y resérvala."
-    },
-    {
-     "d": "olla",
-     "t": "Arma por capas dentro de la olla: salsa, láminas de pasta partidas para que quepan, ricotta y espinaca. Repite."
-    },
-    {
-     "d": "olla",
-     "t": "Mozzarella encima. Bake 30 min. La pasta se cuece en la salsa: no hay que hervirla antes."
-    },
-    {
-     "d": "sinfuego",
-     "t": "Deja reposar 10 min antes de servir o se desarma."
-    }
-   ],
-   "coccion": {
+   "coc": {
     "donde": "olla",
     "texto": "Olla",
     "aparatos": [
      "olla"
     ]
-   }
+   },
+   "tanda": {
+    "max_porciones": 4,
+    "nevera_dias": 4,
+    "congela": true,
+    "nota": "El domingo. Es la única que toma media hora, y rinde toda la semana."
+   },
+   "kcal": 687,
+   "p": 53,
+   "c": 69,
+   "f": 20,
+   "fib": 9,
+   "esp": []
   },
   "l7": {
    "n": "Tinga de garbanzos con tortillas",
-   "g": "almuerzo",
-   "min": 20,
+   "g": "almuerzos",
+   "min": 10,
    "ing": [
     [
      "Garbanzos de lata",
-     190
+     250
     ],
     [
-     "Passata de tomate",
-     120
+     "Salsa mild",
+     60
     ],
     [
-     "Cebolla",
-     70
+     "Cebolla y pimentón congelados",
+     100
     ],
     [
      "Tortilla de maíz",
@@ -1296,200 +1068,138 @@
     ],
     [
      "Cottage alto en proteína",
-     120
-    ],
-    [
-     "Aguacate",
-     30
-    ],
-    [
-     "Limón",
-     10
-    ],
-    [
-     "Aceite de oliva",
-     5
+     150
     ]
    ],
-   "kcal": 633,
-   "p": 35,
-   "c": 79,
-   "f": 19,
-   "fib": 20,
-   "tanda": {
-    "max_porciones": 4,
-    "nevera_dias": 4,
-    "congela": true,
-    "nota": "La tinga congela. Las tortillas al momento."
-   },
-   "condimentos": [
+   "pasos": [
     {
-     "n": "Ajo",
-     "g": 6,
-     "m": "2 dientes"
+     "d": "olla",
+     "t": "OLLA: garbanzos escurridos, salsa y la mezcla congelada de cebolla y pimentón. Nada más."
     },
+    {
+     "d": "olla",
+     "t": "OLLA en Pressure cook 7 min, liberación rápida. Aplasta la mitad de los garbanzos con el tenedor."
+    },
+    {
+     "d": "micro",
+     "t": "Las tortillas 30 segundos en el MICROONDAS entre dos servilletas. Cottage encima al servir."
+    }
+   ],
+   "cond": [
     {
      "n": "Comino molido",
      "g": 2,
      "m": "1 cdta"
     },
     {
-     "n": "Paprika ahumada",
-     "g": 3,
-     "m": "1½ cdta"
-    },
-    {
-     "n": "Orégano seco",
-     "g": 1,
-     "m": "½ cdta"
-    },
-    {
      "n": "Sal",
      "g": 2,
      "m": "1 cdta"
-    },
-    {
-     "n": "Cilantro fresco",
-     "g": 5,
-     "m": "1 puñado"
     }
    ],
-   "pasos": [
-    {
-     "d": "olla",
-     "t": "OLLA en Sauté/sear high con el aceite: cebolla en pluma 6 min, hasta que dore."
-    },
-    {
-     "d": "olla",
-     "t": "Ajo, comino, paprika ahumada y orégano, 45 s. Esa paprika es la que hace la tinga."
-    },
-    {
-     "d": "olla",
-     "t": "Passata y garbanzos escurridos. Pressure cook 8 min, la presión baja sola."
-    },
-    {
-     "d": "olla",
-     "t": "Machaca un tercio para espesar."
-    },
-    {
-     "d": "sarten",
-     "t": "Las tortillas 30 segundos por lado en sartén seca."
-    },
-    {
-     "d": "sinfuego",
-     "t": "Arma los tacos: garbanzos, cottage, aguacate, cilantro y limón."
-    }
-   ],
-   "coccion": {
+   "coc": {
     "donde": "olla",
-    "texto": "Olla + Sartén",
+    "texto": "Olla + Microondas",
     "aparatos": [
      "olla",
-     "sarten"
+     "micro"
     ]
-   }
+   },
+   "tanda": {
+    "max_porciones": 4,
+    "nevera_dias": 5,
+    "congela": true,
+    "nota": "Guarda las tortillas aparte."
+   },
+   "kcal": 624,
+   "p": 41,
+   "c": 84,
+   "f": 12,
+   "fib": 21,
+   "esp": []
   },
   "d1": {
-   "n": "Revuelto ligero de claras con espinaca y tomate",
-   "g": "cena",
-   "min": 8,
+   "n": "Revuelto de claras con espinaca",
+   "g": "cenas",
+   "min": 6,
    "ing": [
     [
      "Clara de huevo",
-     210
+     300
     ],
     [
      "Huevo entero",
      50
     ],
     [
-     "Espinaca",
-     130
-    ],
-    [
-     "Tomate",
-     130
-    ],
-    [
-     "Cottage alto en proteína",
-     90
+     "Espinaca congelada",
+     100
     ],
     [
      "Tostada integral",
      30
+    ],
+    [
+     "Aceite en espray (1 s)",
+     1
     ]
    ],
-   "kcal": 390,
-   "p": 49,
-   "c": 24,
-   "f": 9,
-   "fib": 6,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Ocho minutos, una sartén."
-   },
-   "condimentos": [
+   "pasos": [
+    {
+     "d": "micro",
+     "t": "MICROONDAS: la espinaca congelada 2 min, y escúrrela apretando con el tenedor."
+    },
+    {
+     "d": "sarten",
+     "t": "SARTÉN con espray a fuego medio-bajo: claras, huevo y espinaca juntos, removiendo 3 min."
+    },
+    {
+     "d": "tostadora",
+     "t": "La tostada en la TOSTADORA al mismo tiempo."
+    }
+   ],
+   "cond": [
     {
      "n": "Sal",
      "g": 1,
      "m": "1 pizca"
     },
     {
-     "n": "Pimienta negra",
-     "g": 0.5,
-     "m": "al gusto"
-    },
-    {
-     "n": "Ajo",
-     "g": 3,
-     "m": "1 diente picado"
-    },
-    {
-     "n": "Espray de aceite",
+     "n": "Pimienta",
      "g": 1,
-     "m": "2 segundos"
+     "m": "al gusto"
     }
    ],
-   "pasos": [
-    {
-     "d": "sarten",
-     "t": "Sartén a fuego medio con espray: tomate y ajo, 3 min."
-    },
-    {
-     "d": "sarten",
-     "t": "Espinaca 1 min. Escurre lo que suelte o queda aguado."
-    },
-    {
-     "d": "sarten",
-     "t": "Fuego bajo. Claras y el huevo batidos, revuelve constante 3 min."
-    },
-    {
-     "d": "sarten",
-     "t": "Apaga cuando aún se vean húmedos."
-    },
-    {
-     "d": "sinfuego",
-     "t": "Cottage encima. Una tostada seca al lado."
-    }
-   ],
-   "coccion": {
-    "donde": "otro",
+   "coc": {
+    "donde": "sarten",
     "texto": "Sartén",
     "aparatos": [
-     "sarten"
+     "sarten",
+     "micro",
+     "tostadora"
     ]
-   }
+   },
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Al momento: seis minutos."
+   },
+   "kcal": 330,
+   "p": 46,
+   "c": 17,
+   "f": 7,
+   "fib": 4,
+   "esp": []
   },
   "d2": {
-   "n": "Bowl frío de cottage, huevo y verduras",
-   "g": "cena",
-   "min": 5,
+   "n": "Bowl frío de cottage y huevo",
+   "g": "cenas",
+   "min": 3,
    "ing": [
     [
      "Cottage alto en proteína",
-     180
+     250
     ],
     [
      "Huevo entero",
@@ -1497,376 +1207,124 @@
     ],
     [
      "Tomate",
-     130
-    ],
-    [
-     "Pepino",
-     110
+     120
     ],
     [
      "Aguacate",
-     35
-    ],
-    [
-     "Tostada integral",
-     30
-    ],
-    [
-     "Limón",
-     15
+     10
     ]
    ],
-   "kcal": 480,
-   "p": 41,
-   "c": 32,
-   "f": 21,
-   "fib": 7,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "La cena de los días sin ganas. Cero fuego."
-   },
-   "condimentos": [
+   "pasos": [
+    {
+     "d": "nevera",
+     "t": "Los huevos duros ya están hechos de la tanda del domingo: sácalos de la NEVERA y pártelos."
+    },
+    {
+     "d": "sinfuego",
+     "t": "Cottage en el bowl, huevo, tomate partido y el aguacate. Sin encender nada."
+    }
+   ],
+   "cond": [
     {
      "n": "Sal",
      "g": 1,
      "m": "1 pizca"
     },
     {
-     "n": "Pimienta negra",
-     "g": 0.5,
-     "m": "al gusto"
-    },
-    {
-     "n": "Orégano seco",
+     "n": "Pimienta",
      "g": 1,
-     "m": "½ cdta"
+     "m": "al gusto"
     }
    ],
-   "pasos": [
-    {
-     "d": "nevera",
-     "t": "Los huevos duros ya están del domingo. Pélalos y pártelos."
-    },
-    {
-     "d": "sinfuego",
-     "t": "Tomate y pepino en cubos, aguacate en tajadas."
-    },
-    {
-     "d": "sinfuego",
-     "t": "Todo en un bowl con el cottage, limón, sal, pimienta y orégano."
-    },
-    {
-     "d": "tostadora",
-     "t": "Una tostada al lado. Cinco minutos y no se prende nada."
-    }
-   ],
-   "coccion": {
-    "donde": "otro",
-    "texto": "Tostadora",
+   "coc": {
+    "donde": "nada",
+    "texto": "Sin fuego",
     "aparatos": [
-     "tostadora"
+     "sinfuego",
+     "nevera"
     ]
-   }
+   },
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "La cena de los días que no puedes más."
+   },
+   "kcal": 406,
+   "p": 45,
+   "c": 15,
+   "f": 18,
+   "fib": 2,
+   "esp": []
   },
   "d3": {
-   "n": "Tofu al ajillo con brócoli",
-   "g": "cena",
-   "min": 15,
+   "n": "Tofu con brócoli a la sartén",
+   "g": "cenas",
+   "min": 8,
    "ing": [
     [
      "Tofu firme",
-     190
+     200
     ],
     [
-     "Brócoli",
-     180
-    ],
-    [
-     "Champiñones",
-     110
-    ],
-    [
-     "Cebolla larga",
-     35
+     "Brócoli congelado",
+     200
     ],
     [
      "Salsa de soya",
      20
     ],
     [
-     "Arroz basmati crudo",
-     25
-    ],
-    [
-     "Aceite de oliva",
-     5
+     "Arroz precocido en bolsa",
+     30
     ]
    ],
-   "kcal": 525,
-   "p": 41,
-   "c": 35,
-   "f": 23,
-   "fib": 10,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Al momento: recalentado pierde la costra."
-   },
-   "condimentos": [
+   "pasos": [
     {
-     "n": "Ajo",
-     "g": 12,
-     "m": "4 dientes laminados"
+     "d": "sarten",
+     "t": "SARTÉN bien caliente: el tofu en cubos, 5 min sin moverlo hasta que dore."
     },
+    {
+     "d": "sarten",
+     "t": "Echa el brócoli congelado tal cual y la salsa de soya. 3 min tapado."
+    },
+    {
+     "d": "micro",
+     "t": "El arroz de bolsa en el MICROONDAS 90 segundos."
+    }
+   ],
+   "cond": [
     {
      "n": "Chili en hojuelas",
      "g": 1,
      "m": "½ cdta"
-    },
-    {
-     "n": "Sal",
-     "g": 1,
-     "m": "1 pizca"
     }
    ],
-   "pasos": [
-    {
-     "d": "sarten",
-     "t": "Tofu en lonjas, apretado con papel 2 min. Sartén MUY caliente con el aceite, 4 min por lado sin tocarlo."
-    },
-    {
-     "d": "sarten",
-     "t": "Sácalo. Champiñones 4 min sin sal, brócoli 4 min."
-    },
-    {
-     "d": "sarten",
-     "t": "Ajo laminado AL FINAL, 1 min: al principio se quema y amarga."
-    },
-    {
-     "d": "sarten",
-     "t": "Devuelve el tofu, salsa de soya, chili y cebolla larga."
-    },
-    {
-     "d": "olla",
-     "t": "Arroz aparte en la olla, Pressure cook 5 min."
-    }
-   ],
-   "coccion": {
-    "donde": "olla",
-    "texto": "Sartén + Olla",
+   "coc": {
+    "donde": "sarten",
+    "texto": "Sartén + Microondas",
     "aparatos": [
      "sarten",
-     "olla"
+     "micro"
     ]
-   }
-  },
-  "d4": {
-   "n": "Shakshuka",
-   "g": "cena",
-   "min": 18,
-   "ing": [
-    [
-     "Huevo entero",
-     100
-    ],
-    [
-     "Clara de huevo",
-     120
-    ],
-    [
-     "Passata de tomate",
-     180
-    ],
-    [
-     "Pimentón",
-     110
-    ],
-    [
-     "Cebolla",
-     60
-    ],
-    [
-     "Cottage alto en proteína",
-     110
-    ],
-    [
-     "Tostada integral",
-     30
-    ],
-    [
-     "Aceite de oliva",
-     5
-    ]
-   ],
-   "kcal": 545,
-   "p": 47,
-   "c": 41,
-   "f": 20,
-   "fib": 8,
-   "tanda": {
-    "max_porciones": 2,
-    "nevera_dias": 2,
-    "congela": false,
-    "nota": "La salsa sí se hace por tandas; los huevos van al momento encima."
    },
-   "condimentos": [
-    {
-     "n": "Comino molido",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Paprika ahumada",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Chili en polvo",
-     "g": 1,
-     "m": "½ cdta"
-    },
-    {
-     "n": "Sal",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Pimienta negra",
-     "g": 0.5,
-     "m": "al gusto"
-    }
-   ],
-   "pasos": [
-    {
-     "d": "sarten",
-     "t": "Sartén amplia con el aceite: cebolla y pimentón en tiras, 6 min."
-    },
-    {
-     "d": "sarten",
-     "t": "Comino, paprika ahumada y chili, 30 s. Ese tostado es toda la receta."
-    },
-    {
-     "d": "sarten",
-     "t": "Passata, 8 min a fuego bajo hasta que espese de verdad."
-    },
-    {
-     "d": "sarten",
-     "t": "Huecos con la cuchara, casca los huevos dentro y las claras alrededor. TAPA 5 min."
-    },
-    {
-     "d": "tostadora",
-     "t": "Tostada para mojar. Cottage encima fuera del fuego."
-    }
-   ],
-   "coccion": {
-    "donde": "otro",
-    "texto": "Sartén + Tostadora",
-    "aparatos": [
-     "sarten",
-     "tostadora"
-    ]
-   }
-  },
-  "d5": {
-   "n": "Wrap de carne vegetal con ensalada",
-   "g": "cena",
-   "min": 10,
-   "ing": [
-    [
-     "Carne vegetal molida",
-     130
-    ],
-    [
-     "Wrap Mission wholegrain",
-     71
-    ],
-    [
-     "Espinaca",
-     70
-    ],
-    [
-     "Tomate",
-     90
-    ],
-    [
-     "Cottage alto en proteína",
-     90
-    ],
-    [
-     "Aguacate",
-     25
-    ],
-    [
-     "Limón",
-     15
-    ],
-    [
-     "Aceite de oliva",
-     5
-    ]
-   ],
-   "kcal": 578,
-   "p": 43,
-   "c": 51,
-   "f": 21,
-   "fib": 12,
    "tanda": {
     "max_porciones": 1,
     "nevera_dias": 0,
     "congela": false,
-    "nota": "Diez minutos."
+    "nota": "Al momento: el tofu recalentado pierde la costra."
    },
-   "condimentos": [
-    {
-     "n": "Ajo",
-     "g": 3,
-     "m": "1 diente"
-    },
-    {
-     "n": "Comino molido",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Paprika ahumada",
-     "g": 2,
-     "m": "1 cdta"
-    },
-    {
-     "n": "Sal",
-     "g": 1,
-     "m": "1 pizca"
-    }
-   ],
-   "pasos": [
-    {
-     "d": "sarten",
-     "t": "Sartén caliente con el aceite: la carne vegetal 6 min sin moverla mucho, con comino, paprika y ajo."
-    },
-    {
-     "d": "sarten",
-     "t": "El wrap 20 segundos por lado en la sartén seca: se dobla sin romperse."
-    },
-    {
-     "d": "sinfuego",
-     "t": "Rellena con la carne, espinaca, tomate, cottage y aguacate. Limón y enrolla apretado."
-    }
-   ],
-   "coccion": {
-    "donde": "otro",
-    "texto": "Sartén",
-    "aparatos": [
-     "sarten"
-    ]
-   }
+   "kcal": 413,
+   "p": 38,
+   "c": 20,
+   "f": 18,
+   "fib": 9,
+   "esp": []
   },
-  "d6": {
-   "n": "Omelette de tres huevos con queso",
-   "g": "cena",
-   "min": 8,
+  "d4": {
+   "n": "Shakshuka de sartén",
+   "g": "cenas",
+   "min": 10,
    "ing": [
     [
      "Huevo entero",
@@ -1874,84 +1332,232 @@
     ],
     [
      "Clara de huevo",
-     120
+     180
     ],
     [
-     "Espinaca",
-     90
+     "Passata de tomate",
+     80
     ],
     [
-     "Tomate",
-     90
-    ],
-    [
-     "Queso cheddar light",
-     25
+     "Cebolla y pimentón congelados",
+     100
     ],
     [
      "Tostada integral",
      30
+    ],
+    [
+     "Aceite en espray (1 s)",
+     1
     ]
    ],
-   "kcal": 451,
-   "p": 46,
-   "c": 19,
-   "f": 20,
-   "fib": 5,
+   "pasos": [
+    {
+     "d": "sarten",
+     "t": "SARTÉN con espray: la mezcla congelada de cebolla y pimentón y la passata, 4 min a fuego medio."
+    },
+    {
+     "d": "sarten",
+     "t": "Echa las claras y revuelve 1 min. Luego haz tres huecos con la cuchara, parte los huevos dentro y tapa 4 min."
+    },
+    {
+     "d": "tostadora",
+     "t": "La tostada en la TOSTADORA para recoger la salsa."
+    }
+   ],
+   "cond": [
+    {
+     "n": "Comino molido",
+     "g": 2,
+     "m": "1 cdta"
+    },
+    {
+     "n": "Paprika ahumada",
+     "g": 2,
+     "m": "1 cdta"
+    },
+    {
+     "n": "Sal",
+     "g": 1,
+     "m": "1 pizca"
+    }
+   ],
+   "coc": {
+    "donde": "sarten",
+    "texto": "Sartén",
+    "aparatos": [
+     "sarten",
+     "tostadora"
+    ]
+   },
    "tanda": {
     "max_porciones": 1,
     "nevera_dias": 0,
     "congela": false,
-    "nota": "Ocho minutos."
+    "nota": "Al momento: el huevo no se recalienta."
    },
-   "condimentos": [
+   "kcal": 447,
+   "p": 44,
+   "c": 27,
+   "f": 17,
+   "fib": 5,
+   "esp": []
+  },
+  "d5": {
+   "n": "Wrap de carne vegetal",
+   "g": "cenas",
+   "min": 6,
+   "ing": [
+    [
+     "Wrap Mission wholegrain",
+     64
+    ],
+    [
+     "Carne vegetal molida",
+     150
+    ],
+    [
+     "Salsa mild",
+     30
+    ],
+    [
+     "Queso cheddar light",
+     10
+    ],
+    [
+     "Espinaca",
+     30
+    ]
+   ],
+   "pasos": [
+    {
+     "d": "sarten",
+     "t": "SARTÉN: la carne vegetal 4 min, luego la salsa 1 min."
+    },
+    {
+     "d": "sinfuego",
+     "t": "Sobre el wrap: la carne, el queso y la espinaca cruda. Enrolla y ya."
+    }
+   ],
+   "cond": [
+    {
+     "n": "Comino molido",
+     "g": 2,
+     "m": "1 cdta"
+    },
+    {
+     "n": "Sal",
+     "g": 1,
+     "m": "1 pizca"
+    }
+   ],
+   "coc": {
+    "donde": "sarten",
+    "texto": "Sartén",
+    "aparatos": [
+     "sarten"
+    ]
+   },
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Seis minutos y un solo sartén."
+   },
+   "kcal": 425,
+   "p": 35,
+   "c": 41,
+   "f": 12,
+   "fib": 8,
+   "esp": []
+  },
+  "d6": {
+   "n": "Omelette de tres huevos con queso",
+   "g": "cenas",
+   "min": 7,
+   "ing": [
+    [
+     "Huevo entero",
+     165
+    ],
+    [
+     "Clara de huevo",
+     130
+    ],
+    [
+     "Queso cheddar light",
+     10
+    ],
+    [
+     "Espinaca congelada",
+     80
+    ],
+    [
+     "Tostada integral",
+     30
+    ],
+    [
+     "Aceite en espray (1 s)",
+     1
+    ]
+   ],
+   "pasos": [
+    {
+     "d": "micro",
+     "t": "MICROONDAS: la espinaca congelada 2 min, escúrrela apretando."
+    },
+    {
+     "d": "sarten",
+     "t": "SARTÉN con espray a fuego medio: los huevos y las claras batidos juntos, la espinaca y el queso encima. Tapa 3 min y dobla."
+    },
+    {
+     "d": "tostadora",
+     "t": "La tostada en la TOSTADORA."
+    }
+   ],
+   "cond": [
     {
      "n": "Sal",
      "g": 1,
      "m": "1 pizca"
     },
     {
-     "n": "Pimienta negra",
-     "g": 0.5,
-     "m": "al gusto"
-    },
-    {
-     "n": "Espray de aceite",
+     "n": "Pimienta",
      "g": 1,
-     "m": "2 segundos"
+     "m": "al gusto"
     }
    ],
-   "pasos": [
-    {
-     "d": "sarten",
-     "t": "Sartén a fuego medio con espray: tomate 2 min, espinaca 1 min. Escurre y saca."
-    },
-    {
-     "d": "sarten",
-     "t": "Fuego bajo. Huevos y claras batidos, 2 min SIN tocar hasta que cuaje el fondo."
-    },
-    {
-     "d": "sarten",
-     "t": "El relleno y el queso sobre una mitad, dobla, 1 min más."
-    },
-    {
-     "d": "tostadora",
-     "t": "Tostada al lado."
-    }
-   ],
-   "coccion": {
-    "donde": "otro",
-    "texto": "Sartén + Tostadora",
+   "coc": {
+    "donde": "sarten",
+    "texto": "Sartén",
     "aparatos": [
      "sarten",
+     "micro",
      "tostadora"
     ]
-   }
+   },
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Al momento."
+   },
+   "kcal": 426,
+   "p": 44,
+   "c": 16,
+   "f": 20,
+   "fib": 4,
+   "esp": []
   },
   "s1": {
    "n": "YoPRO con granola",
-   "g": "snack",
+   "g": "snacks",
    "min": 1,
+   "kcal": 219,
+   "p": 18,
+   "c": 27,
+   "f": 3,
+   "fib": 4,
    "ing": [
     [
      "YoPRO",
@@ -1959,43 +1565,44 @@
     ],
     [
      "Granola",
-     30
+     20
     ],
     [
      "Berries congelados",
      60
     ]
    ],
-   "kcal": 264,
-   "p": 19,
-   "c": 34,
-   "f": 5,
-   "fib": 5,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "El snack sin preparación."
-   },
-   "condimentos": [],
+   "esp": [],
    "pasos": [
     {
      "d": "sinfuego",
      "t": "Abre el YoPRO, granola y berries encima. Un minuto y nada que lavar."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "nada",
     "texto": "Sin fuego",
     "aparatos": [
      "sinfuego"
     ]
+   },
+   "cond": [],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "El snack sin preparación."
    }
   },
   "s2": {
    "n": "Batido de proteína con berries",
-   "g": "snack",
+   "g": "snacks",
    "min": 2,
+   "kcal": 192,
+   "p": 22,
+   "c": 18,
+   "f": 3,
+   "fib": 8,
    "ing": [
     [
      "Proteína en polvo",
@@ -2006,18 +1613,7 @@
      150
     ]
    ],
-   "kcal": 192,
-   "p": 22,
-   "c": 18,
-   "f": 3,
-   "fib": 8,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Dos minutos."
-   },
-   "condimentos": [],
+   "esp": [],
    "pasos": [
     {
      "d": "licuadora",
@@ -2028,18 +1624,30 @@
      "t": "21 g de proteína y el 99% del hierro del día. No con café ni té: bloquean el hierro."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "otro",
     "texto": "Licuadora",
     "aparatos": [
      "licuadora"
     ]
+   },
+   "cond": [],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Dos minutos."
    }
   },
   "s3": {
    "n": "Yogur griego con proteína y berries",
-   "g": "snack",
+   "g": "snacks",
    "min": 2,
+   "kcal": 283,
+   "p": 39,
+   "c": 22,
+   "f": 3,
+   "fib": 5,
    "ing": [
     [
      "Yogurt griego casero",
@@ -2054,18 +1662,21 @@
      80
     ]
    ],
-   "kcal": 283,
-   "p": 39,
-   "c": 22,
-   "f": 3,
-   "fib": 5,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Dos minutos."
+   "esp": [],
+   "pasos": [
+    {
+     "d": "sinfuego",
+     "t": "Yogurt y proteína, revuelve. Berries y canela encima."
+    }
+   ],
+   "coc": {
+    "donde": "nada",
+    "texto": "Sin fuego",
+    "aparatos": [
+     "sinfuego"
+    ]
    },
-   "condimentos": [
+   "cond": [
     {
      "n": "Canela",
      "g": 1,
@@ -2077,60 +1688,59 @@
      "m": "al gusto"
     }
    ],
-   "pasos": [
-    {
-     "d": "sinfuego",
-     "t": "Yogurt y proteína, revuelve. Berries y canela encima."
-    }
-   ],
-   "coccion": {
-    "donde": "nada",
-    "texto": "Sin fuego",
-    "aparatos": [
-     "sinfuego"
-    ]
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Dos minutos."
    }
   },
   "s4": {
    "n": "YoPRO solo",
-   "g": "snack",
+   "g": "snacks",
    "min": 1,
+   "kcal": 99,
+   "p": 15,
+   "c": 8,
+   "f": 0,
+   "fib": 0,
    "ing": [
     [
      "YoPRO",
      160
     ]
    ],
-   "kcal": 99,
-   "p": 15,
-   "c": 8,
-   "f": 0,
-   "fib": 0,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "El que te salva cuando llegas con hambre a las 6 pm."
-   },
-   "condimentos": [],
+   "esp": [],
    "pasos": [
     {
      "d": "sinfuego",
      "t": "Un YoPRO del refrigerador, directo. 15 g de proteína, cero azúcar añadido y nada que lavar."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "nada",
     "texto": "Sin fuego",
     "aparatos": [
      "sinfuego"
     ]
+   },
+   "cond": [],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "El que te salva cuando llegas con hambre a las 6 pm."
    }
   },
   "s5": {
    "n": "Cottage con granola y canela",
-   "g": "snack",
+   "g": "snacks",
    "min": 2,
+   "kcal": 300,
+   "p": 28,
+   "c": 27,
+   "f": 8,
+   "fib": 4,
    "ing": [
     [
      "Cottage alto en proteína",
@@ -2138,25 +1748,28 @@
     ],
     [
      "Granola",
-     25
+     20
     ],
     [
      "Berries congelados",
      60
     ]
    ],
-   "kcal": 322,
-   "p": 28,
-   "c": 30,
-   "f": 9,
-   "fib": 4,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Dos minutos."
+   "esp": [],
+   "pasos": [
+    {
+     "d": "sinfuego",
+     "t": "Cottage en un bowl, granola y berries encima, canela. Dulce y 26 g de proteína."
+    }
+   ],
+   "coc": {
+    "donde": "nada",
+    "texto": "Sin fuego",
+    "aparatos": [
+     "sinfuego"
+    ]
    },
-   "condimentos": [
+   "cond": [
     {
      "n": "Canela",
      "g": 1,
@@ -2168,70 +1781,69 @@
      "m": "al gusto"
     }
    ],
-   "pasos": [
-    {
-     "d": "sinfuego",
-     "t": "Cottage en un bowl, granola y berries encima, canela. Dulce y 26 g de proteína."
-    }
-   ],
-   "coccion": {
-    "donde": "nada",
-    "texto": "Sin fuego",
-    "aparatos": [
-     "sinfuego"
-    ]
-   }
-  },
-  "s6": {
-   "n": "Banana con mantequilla de maní",
-   "g": "snack",
-   "min": 2,
-   "ing": [
-    [
-     "Banana",
-     120
-    ],
-    [
-     "Mantequilla de maní",
-     20
-    ]
-   ],
-   "kcal": 227,
-   "p": 6,
-   "c": 30,
-   "f": 10,
-   "fib": 4,
    "tanda": {
     "max_porciones": 1,
     "nevera_dias": 0,
     "congela": false,
     "nota": "Dos minutos."
-   },
-   "condimentos": [
-    {
-     "n": "Canela",
-     "g": 1,
-     "m": "½ cdta"
-    }
+   }
+  },
+  "s6": {
+   "n": "Banana con mantequilla de maní",
+   "g": "snacks",
+   "min": 2,
+   "kcal": 161,
+   "p": 5,
+   "c": 20,
+   "f": 8,
+   "fib": 3,
+   "ing": [
+    [
+     "Banana",
+     80
+    ],
+    [
+     "Mantequilla de maní",
+     15
+    ]
    ],
+   "esp": [],
    "pasos": [
     {
      "d": "sinfuego",
      "t": "Banana en rodajas con 20 g de mantequilla de maní. PÉSALOS: la cucharada a ojo son 35-40 g."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "nada",
     "texto": "Sin fuego",
     "aparatos": [
      "sinfuego"
     ]
+   },
+   "cond": [
+    {
+     "n": "Canela",
+     "g": 1,
+     "m": "½ cdta"
+    }
+   ],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Dos minutos."
    }
   },
   "s7": {
    "n": "Batido pre-gym de banana y avena",
-   "g": "snack",
+   "g": "snacks",
    "min": 3,
+   "kcal": 377,
+   "p": 43,
+   "c": 40,
+   "f": 5,
+   "fib": 6,
    "ing": [
     [
      "Yogurt griego casero",
@@ -2239,35 +1851,18 @@
     ],
     [
      "Banana",
-     110
+     80
     ],
     [
      "Avena en hojuelas",
-     20
+     15
     ],
     [
      "Proteína en polvo",
      30
     ]
    ],
-   "kcal": 423,
-   "p": 44,
-   "c": 50,
-   "f": 5,
-   "fib": 7,
-   "tanda": {
-    "max_porciones": 1,
-    "nevera_dias": 0,
-    "congela": false,
-    "nota": "Tres minutos."
-   },
-   "condimentos": [
-    {
-     "n": "Canela",
-     "g": 1,
-     "m": "½ cdta"
-    }
-   ],
+   "esp": [],
    "pasos": [
     {
      "d": "licuadora",
@@ -2278,135 +1873,246 @@
      "t": "Tómalo 60-90 min antes de entrenar."
     }
    ],
-   "coccion": {
+   "coc": {
     "donde": "otro",
     "texto": "Licuadora",
     "aparatos": [
      "licuadora"
     ]
+   },
+   "cond": [
+    {
+     "n": "Canela",
+     "g": 1,
+     "m": "½ cdta"
+    }
+   ],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Tres minutos."
    }
+  },
+  "d7": {
+   "n": "Schnitzel con ensalada",
+   "g": "cenas",
+   "min": 12,
+   "esp": [],
+   "ing": [
+    [
+     "Schnitzel Plantein",
+     150
+    ],
+    [
+     "Cottage alto en proteína",
+     100
+    ],
+    [
+     "Espinaca",
+     60
+    ],
+    [
+     "Tomate",
+     100
+    ],
+    [
+     "Aceite en espray (1 s)",
+     1
+    ]
+   ],
+   "pasos": [
+    {
+     "d": "olla",
+     "t": "OLLA en Bake 200° con un golpe de aceite en espray: los schnitzels 12 min, les das vuelta a los 6. Congelados, directo de la caja."
+    },
+    {
+     "d": "sinfuego",
+     "t": "Espinaca cruda y tomate partido en el plato, con el cottage al lado. Nada que picar en serio."
+    }
+   ],
+   "cond": [
+    {
+     "n": "Limón",
+     "g": 10,
+     "m": "½ limón"
+    },
+    {
+     "n": "Sal",
+     "g": 1,
+     "m": "1 pizca"
+    }
+   ],
+   "coc": {
+    "donde": "olla",
+    "texto": "Olla · Bake",
+    "aparatos": [
+     "olla"
+    ]
+   },
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "La cena de no pensar. Doce minutos y uno de ellos es partir un tomate."
+   },
+   "kcal": 422,
+   "p": 35,
+   "c": 29,
+   "f": 16,
+   "fib": 7
+  },
+  "d8": {
+   "n": "Quorn con brócoli",
+   "g": "cenas",
+   "min": 8,
+   "esp": [],
+   "ing": [
+    [
+     "Quorn trozos tipo pollo",
+     180
+    ],
+    [
+     "Brócoli congelado",
+     200
+    ],
+    [
+     "Salsa de soya",
+     20
+    ],
+    [
+     "Arroz precocido en bolsa",
+     40
+    ],
+    [
+     "Aceite en espray (1 s)",
+     1
+    ]
+   ],
+   "pasos": [
+    {
+     "d": "sarten",
+     "t": "SARTÉN con espray bien caliente: el Quorn congelado tal cual, 5 min."
+    },
+    {
+     "d": "sarten",
+     "t": "Echa el brócoli congelado y la salsa de soya, 3 min tapado."
+    },
+    {
+     "d": "micro",
+     "t": "El arroz de bolsa en el MICROONDAS 90 segundos."
+    }
+   ],
+   "cond": [
+    {
+     "n": "Chili en hojuelas",
+     "g": 1,
+     "m": "½ cdta"
+    }
+   ],
+   "coc": {
+    "donde": "sarten",
+    "texto": "Sartén + Microondas",
+    "aparatos": [
+     "sarten",
+     "micro"
+    ]
+   },
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "Del congelador al sartén sin descongelar. Ocho minutos."
+   },
+   "kcal": 322,
+   "p": 35,
+   "c": 26,
+   "f": 7,
+   "fib": 16
   }
  },
  "semana": {
-  "Lunes": {
-   "tipo": "entreno",
-   "ids": [
-    "b4",
-    "l7",
-    "s4",
-    "s5",
-    "d6"
-   ],
-   "total": [
-    2026,
-    173,
-    186,
-    60,
-    40
-   ]
-  },
-  "Martes": {
-   "tipo": "entreno",
-   "ids": [
-    "b3",
-    "l2",
-    "s2",
-    "s3",
-    "d5"
-   ],
-   "total": [
-    2042,
-    172,
-    182,
-    62,
-    39
-   ]
-  },
-  "Miércoles": {
-   "tipo": "descanso",
-   "ids": [
-    "b5",
-    "l6",
-    "s2",
-    "s4",
-    "d3"
-   ],
-   "total": [
-    1967,
-    174,
-    172,
-    58,
-    37
-   ]
-  },
-  "Jueves": {
-   "tipo": "entreno",
-   "ids": [
-    "b4",
-    "l5",
-    "s1",
-    "s2",
-    "d6"
-   ],
-   "total": [
-    1985,
-    172,
-    185,
-    56,
-    39
-   ]
-  },
-  "Viernes": {
-   "tipo": "entreno",
-   "ids": [
-    "b2",
-    "l2",
-    "s1",
-    "s2",
-    "d5"
-   ],
-   "total": [
-    2099,
-    172,
-    202,
-    58,
-    39
-   ]
-  },
-  "Sábado": {
-   "tipo": "descanso",
-   "ids": [
-    "b1",
-    "l7",
-    "s3",
-    "s4",
-    "d3"
-   ],
-   "total": [
-    2055,
-    176,
-    184,
-    63,
-    38
-   ]
-  },
-  "Domingo": {
-   "tipo": "descanso",
-   "ids": [
-    "b8",
-    "l3",
-    "s1",
-    "s4",
-    "d1"
-   ],
-   "total": [
-    2012,
-    174,
-    177,
-    62,
-    43
-   ]
-  }
+  "entreno": [
+   {
+    "comidas": [
+     "b4",
+     "l7",
+     "d8"
+    ],
+    "snacks": [
+     "s4",
+     "s5"
+    ]
+   },
+   {
+    "comidas": [
+     "b3",
+     "l2",
+     "d5"
+    ],
+    "snacks": [
+     "s2",
+     "s3"
+    ]
+   },
+   {
+    "comidas": [
+     "b4",
+     "l5",
+     "d6"
+    ],
+    "snacks": [
+     "s1",
+     "s2"
+    ]
+   },
+   {
+    "comidas": [
+     "b2",
+     "l2",
+     "d7"
+    ],
+    "snacks": [
+     "s1",
+     "s2"
+    ]
+   }
+  ],
+  "descanso": [
+   {
+    "comidas": [
+     "b5",
+     "l6",
+     "d3"
+    ],
+    "snacks": [
+     "s2",
+     "s4"
+    ]
+   },
+   {
+    "comidas": [
+     "b1",
+     "l7",
+     "d2"
+    ],
+    "snacks": [
+     "s3",
+     "s4"
+    ]
+   },
+   {
+    "comidas": [
+     "b8",
+     "l3",
+     "d1"
+    ],
+    "snacks": [
+     "s1",
+     "s4"
+    ]
+   }
+  ]
  },
  "preferencias": {
   "vegetariano": true,
@@ -2524,7 +2230,9 @@
     "Berries congelados",
     "Banana",
     "Manzana",
-    "Sandía"
+    "Sandía",
+    "Queso cheddar light",
+    "Parmesano"
    ],
    "aparte": [
     "Arroz basmati crudo",
@@ -2532,7 +2240,9 @@
     "Wrap Mission wholegrain",
     "Arepa Sary con queso",
     "Harina PAN",
-    "Avena en hojuelas"
+    "Avena en hojuelas",
+    "Arroz precocido en bolsa",
+    "Tortilla de maíz"
    ]
   },
   "domingo": [

@@ -319,10 +319,7 @@
    "Coles Free Range Eggs, docena 700 g",
    ""
   ],
-  "Clara de huevo": [
-   "Farm Pride Frozen Egg Whites 950 ml",
-   "congelador, el que ya tienes"
-  ],
+  "Clara de huevo": "Farm Pride Frozen Egg Whites (bolsa con pico) — la que ya tienes",
   "Tofu firme": [
    "Coles Firm Tofu 450 g",
    "o el Macro de Woolies que ya compraste"
@@ -363,10 +360,7 @@
    "Coles Baby Spinach 280 g",
    "bolsa, sección de ensaladas"
   ],
-  "Espinaca congelada": [
-   "Coles Frozen Chopped Spinach 500 g",
-   "para lo cocido: mitad de precio"
-  ],
+  "Espinaca congelada": "Coles Frozen Chopped Spinach 250 g",
   "Brócoli": [
    "suelto, por kilo",
    ""
@@ -531,10 +525,7 @@
    "Sary arepas 600 g",
    "tienda latina"
   ],
-  "Passata de tomate": [
-   "Mutti Passata 700 g",
-   "o Coles Tomato Passata"
-  ],
+  "Passata de tomate": "Coles Italian Passata 700 g — la que ya tienes",
   "Pasta de tomate": [
    "Leggo's Tomato Paste 140 g",
    ""
@@ -595,10 +586,7 @@
    "Masterfoods",
    "toda la línea está en Coles, frascos de 25-50 g"
   ],
-  "YoPRO": [
-   "Danone YoPRO pouch 160 g",
-   "nevera de yogures"
-  ],
+  "YoPRO": "Danone YoPRO 15 g Protein 160 g — el que ya tienes",
   "Tortilla de maíz": [
    "Mission Corn Tortillas 300 g",
    "pasillo mexicano"
@@ -610,7 +598,16 @@
   "Mozzarella light": [
    "Perfect Italiano Mozzarella 250 g",
    ""
-  ]
+  ],
+  "Cebolla y pimentón congelados": "Coles Frozen Diced Onion 500 g + Coles Frozen Sliced Capsicum Strips 500 g",
+  "Brócoli congelado": "Coles Frozen Broccoli Florets 500 g",
+  "Arroz precocido en bolsa": "SunRice Jasmine Microwave Rice 250 g (pouch)",
+  "Tofu frito en bolsa (puffs)": "Unigreen Fried Bean Curd (bolsa naranja, congelador) — el que ya tienes",
+  "Tofu de huevo en rollo": "Unigreen Egg Tofu en rollo 150 g — el que ya tienes",
+  "Yogur griego Farmers Union": "Farmers Union Greek Style High Protein No Added Sugar 500 g",
+  "Salsa de pizza Leggo's": "Leggo's Pizza Sauce Garlic Onion & Herbs 400 g",
+  "Schnitzel Plantein": "Plantein Plant-Based Schnitzels 300 g (congelador)",
+  "Quorn trozos tipo pollo": "Quorn Meat-Free Chicken Pieces 300 g — NO está en Coles: FoodWorks ($6.99) o Drakes"
  },
  "_nota_marcas": "Nombres y tamaños cambian cada temporada: guíate por la descripción, no por el nombre exacto. La marca propia de Coles suele ser la más barata y sirve igual en todo lo básico."
 }

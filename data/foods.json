@@ -630,6 +630,83 @@
    "c": 78.0,
    "f": 1.0,
    "fib": 2.0
+  },
+  "Cebolla y pimentón congelados": {
+   "kcal": 36,
+   "p": 1.1,
+   "c": 7.0,
+   "f": 0.2,
+   "fib": 1.9
+  },
+  "Brócoli congelado": {
+   "kcal": 28,
+   "p": 2.9,
+   "c": 2.2,
+   "f": 0.4,
+   "fib": 2.8
+  },
+  "Espinaca congelada": {
+   "kcal": 28,
+   "p": 3.4,
+   "c": 1.5,
+   "f": 0.5,
+   "fib": 2.5
+  },
+  "Arroz precocido en bolsa": {
+   "kcal": 150,
+   "p": 3.0,
+   "c": 31.0,
+   "f": 1.5,
+   "fib": 0.9
+  },
+  "Tofu frito en bolsa (puffs)": {
+   "kcal": 284,
+   "p": 23.1,
+   "c": 0.5,
+   "f": 19.9,
+   "fib": 1.5
+  },
+  "Tofu de huevo en rollo": {
+   "kcal": 81,
+   "p": 7.5,
+   "c": 2.6,
+   "f": 4.8,
+   "fib": 1.5
+  },
+  "Quorn trozos tipo pollo": {
+   "kcal": 108,
+   "p": 14.5,
+   "c": 4.5,
+   "f": 3.0,
+   "fib": 5.5
+  },
+  "Schnitzel Plantein": {
+   "kcal": 200,
+   "p": 13.4,
+   "c": 14.0,
+   "f": 9.0,
+   "fib": 3.0
+  },
+  "Salsa de pizza Leggo's": {
+   "kcal": 70,
+   "p": 2.0,
+   "c": 12.0,
+   "f": 0.8,
+   "fib": 1.8
+  },
+  "Yogur griego Farmers Union": {
+   "kcal": 97,
+   "p": 9.4,
+   "c": 5.5,
+   "f": 4.3,
+   "fib": 0.0
   }
- }
+ },
+ "_sin_verificar": [
+  "Quorn trozos tipo pollo",
+  "Salsa de pizza Leggo's",
+  "Schnitzel Plantein",
+  "Yogur griego Farmers Union"
+ ],
+ "_nota_verificar": "Estos cuatro NO salen del panel de su paquete: son valores del fabricante o del frente de la caja. Cuando llegue la foto del panel se corrigen y se recalculan todas las recetas que los usan."
 }

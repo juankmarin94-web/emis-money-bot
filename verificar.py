@@ -52,6 +52,15 @@ CLAVES = {
  "Arepa casera (Harina PAN)": ["arepa", "masa", "harina pan"],
  "Mozzarella light": ["mozzarella"], "Queso cheddar light": ["queso", "cheddar"],
  "Leche de soya": ["leche de soya"], "Sandía": ["sandia"],
+ "Cebolla y pimentón congelados": ["cebolla", "pimenton"],
+ "Brócoli congelado": ["brocoli"], "Espinaca congelada": ["espinaca"],
+ "Arroz precocido en bolsa": ["arroz"], "Lentejas de lata": ["lenteja"],
+ "Quorn trozos tipo pollo": ["quorn"], "Schnitzel Plantein": ["schnitzel"],
+ "Salsa de pizza Leggo's": ["leggo", "salsa de pizza"],
+ "Yogur griego Farmers Union": ["yogur"],
+ "Tofu frito en bolsa (puffs)": ["tofu frito", "puffs"],
+ "Tofu de huevo en rollo": ["tofu de huevo"],
+ "Aceite en espray (1 s)": ["espray", "aceite"],
 }
 # Palabras que, si aparecen en un paso, obligan a que el ingrediente esté en la lista.
 REVERSO = {
@@ -73,11 +82,14 @@ def main():
                 fallos.append((rid, "sin clave", nombre)); continue
             if not any(pelar(c) in texto for c in claves):
                 fallos.append((rid, "no se usa", nombre))
-        if "condimentos" not in r:
+        # El diario guarda los condimentos en "cond"; el plan los guardaba en
+        # "condimentos". Si solo se mira uno, media verificación no corre.
+        cond = r.get("cond", r.get("condimentos"))
+        if cond is None:
             fallos.append((rid, "sin condimentos", "—"))
         # y al revés: si un paso nombra algo que no está en la lista, no lo compras
         nombres = {n for n, _ in r["ing"]}
-        nombres |= {c["n"] for c in r.get("condimentos", [])}
+        nombres |= {c["n"] for c in (cond or [])}
         tengo = pelar(" ".join(nombres))
         for palabra, ingrediente in REVERSO.items():
             if palabra in texto and pelar(ingrediente) not in tengo:
