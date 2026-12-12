@@ -430,6 +430,19 @@ footer{padding:8px 0 40px;color:var(--ink-faint);font-size:11.5px;line-height:1.
           </div>
 
           <div class="field">
+            <span class="lbl">Báscula de composición</span>
+            <div class="row">
+              <input type="number" id="inGrasa" step="0.1" min="3" max="70" placeholder="grasa %"
+                     inputmode="decimal" aria-label="Porcentaje de grasa corporal">
+              <input type="number" id="inVisc" step="0.5" min="1" max="40" placeholder="visceral"
+                     inputmode="decimal" aria-label="Índice de grasa visceral">
+              <button class="btn" id="btnComp">Guardar</button>
+            </div>
+            <span class="hint">Mismas condiciones que el peso: en ayunas, descalzo, pies secos. La bioimpedancia
+              se mueve con la hidratación, así que el número de un día no significa nada — la tendencia de un mes sí.</span>
+          </div>
+
+          <div class="field">
             <span class="lbl">WHOOP de anoche</span>
             <div class="row" id="whoopRow">
               <span class="btn ghost filebtn" id="whoopFileWrap">Subir captura
@@ -456,6 +469,13 @@ footer{padding:8px 0 40px;color:var(--ink-faint);font-size:11.5px;line-height:1.
       <div class="cbody tight"><div class="tiles" id="progTiles"></div>
         <p class="calib" id="progLectura"></p>
         <div id="progHito"></div></div>
+    </div>
+
+    <div class="card" id="cardComp" hidden>
+      <div class="chead"><h2>Composición</h2><span class="lbl" id="compTag"></span></div>
+      <div class="cbody tight"><div class="tiles" id="compTiles"></div>
+        <p class="calib" id="compLectura"></p>
+        <div id="compVisc"></div></div>
     </div>
 
     <div class="card">
@@ -1059,6 +1079,89 @@ function renderProgreso(){
     : `<div class="tblock"><p class="note">Llegaste a todos los hitos.</p></div>`;
 }
 
+/* ── Composición: el peso no distingue grasa de músculo; esto sí ──── */
+const VISC_BANDAS = [
+  {max: 9,  e: 'ok',   t: 'sano'},
+  {max: 14, e: 'warn', t: 'elevado'},
+  {max: 99, e: 'bad',  t: 'alto'}
+];
+const bandaVisc = v => VISC_BANDAS.find(b => v <= b.max);
+
+/* Devuelve las entradas de composición ordenadas, con el peso de ese día:
+   sin peso no se puede pasar de porcentaje a kilos, que es lo que importa. */
+function serieComp(){
+  return Object.keys(semana).filter(f => semana[f]?.comp?.grasa && semana[f]?.peso && f <= HOY)
+    .sort().map(f => {
+      const c = semana[f].comp, kg = +semana[f].peso;
+      const grasaKg = kg * (+c.grasa) / 100;
+      return {f, kg, pct: +c.grasa, visceral: c.visceral == null ? null : +c.visceral,
+              grasaKg, magraKg: kg - grasaKg};
+    });
+}
+
+function renderComposicion(){
+  const serie = serieComp();
+  const card = $('cardComp');
+  if (!serie.length){ card.hidden = true; return; }
+  card.hidden = false;
+
+  const u = serie[serie.length - 1], pri = serie[0];
+  const meta = D.perfil.peso_meta_kg;
+  // Si llega a la meta conservando la masa magra de hoy, ¿en qué % queda?
+  const pctEnMeta = (meta - u.magraKg) / meta * 100;
+  const dMagra = serie.length > 1 ? u.magraKg - pri.magraKg : null;
+  const dGrasa = serie.length > 1 ? u.grasaKg - pri.grasaKg : null;
+
+  $('compTag').textContent = serie.length === 1 ? 'primera medida'
+    : serie.length + ' medidas · desde ' + pri.f.slice(8) + '/' + pri.f.slice(5,7);
+
+  $('compTiles').innerHTML =
+    tile({v: u.grasaKg.toFixed(1), u: 'kg', l: 'Grasa' + (dGrasa != null
+          ? ' · ' + (dGrasa <= 0 ? '−' : '+') + Math.abs(dGrasa).toFixed(1) : ''),
+          estado: dGrasa != null && dGrasa < 0 ? 'ok' : ''})
+  + tile({v: u.magraKg.toFixed(1), u: 'kg', l: 'Masa magra' + (dMagra != null
+          ? ' · ' + (dMagra >= 0 ? '+' : '−') + Math.abs(dMagra).toFixed(1) : ''),
+          estado: dMagra == null ? '' : dMagra >= -0.5 ? 'ok' : 'bad'})
+  + tile({v: u.pct.toFixed(1), u: '%', l: 'Grasa corporal'})
+  + tile({v: pctEnMeta.toFixed(1), u: '%', l: 'Grasa a los ' + meta.toFixed(0) + ' kg',
+          estado: pctEnMeta <= 20 ? 'ok' : ''});
+
+  let lec = '<b>La meta no son ' + meta.toFixed(0) + ' kg: son '
+    + (u.grasaKg - (meta - u.magraKg)).toFixed(1) + ' kg de grasa menos.</b> '
+    + 'Hoy cargas ' + u.grasaKg.toFixed(1) + ' kg de grasa y ' + u.magraKg.toFixed(1)
+    + ' kg de masa magra. Si llegas a ' + meta.toFixed(0) + ' kg sin perder nada de esa masa magra, '
+    + 'quedas en ' + pctEnMeta.toFixed(1) + '% de grasa. ';
+  if (dMagra == null){
+    lec += 'Esta es la primera medida: a partir de la segunda, el número que hay que vigilar '
+         + 'es la masa magra, y su trabajo es no bajar.';
+  } else if (dMagra < -0.5){
+    lec += '<b>Y ahí está el problema: la masa magra bajó ' + Math.abs(dMagra).toFixed(1)
+         + ' kg.</b> Eso es músculo saliendo con la grasa. Sube la proteína y no recortes más calorías.';
+  } else if (dGrasa < 0){
+    lec += 'Vas bien: la grasa bajó ' + Math.abs(dGrasa).toFixed(1) + ' kg y la masa magra se mantuvo. '
+         + 'Eso es exactamente lo que se busca.';
+  } else {
+    lec += 'La masa magra se mantiene, que es lo que importa. La grasa todavía no se mueve.';
+  }
+  $('compLectura').innerHTML = '<span class="ct">Lectura</span>' + lec;
+
+  if (u.visceral != null){
+    const b = bandaVisc(u.visceral);
+    $('compVisc').innerHTML = '<div class="tblock"><div class="th">'
+      + '<span class="tn">Grasa visceral · ' + esc(b.t) + '</span>'
+      + '<span class="tid">' + u.visceral.toFixed(0) + ' · sano ≤ 9</span></div>'
+      + '<p class="' + (b.e === 'ok' ? 'note' : 'tope') + '" style="margin-top:7px">'
+      + (b.e === 'ok'
+         ? 'En rango. Es la grasa que rodea los órganos y la que más pesa en el hígado graso.'
+         : 'Esta es la grasa que envuelve los órganos, y es la que conecta con tu ALT de 68: '
+         + 'el hígado graso y la grasa visceral son el mismo cuadro. Es también la primera que '
+         + 'se va con el déficit, así que es el número que más razones tienes para seguir.')
+      + '</p></div>';
+  } else {
+    $('compVisc').innerHTML = '';
+  }
+}
+
 /* ── Reto: lo que se mide es lo que se mueve ──────────────────────── */
 const RETO_REGLAS = () => (D.reto || {}).reglas || [];
 
@@ -1570,8 +1673,8 @@ function renderNav(){
   $('navPrev').disabled = false;
 
   // Todo lo que escribe se apaga en un día que aún no ha llegado.
-  const apagar = ['inWeight','btnWeight','inCintura','btnCintura','inRec','inSleep','inStrain','btnWhoopSave',
-                  'btnWhoopManual','inExtra'];
+  const apagar = ['inWeight','btnWeight','inCintura','btnCintura','inGrasa','inVisc','btnComp',
+                  'inRec','inSleep','inStrain','btnWhoopSave','btnWhoopManual','inExtra'];
   apagar.forEach(id => { const el = $(id); if (el) el.disabled = fut; });
   $('btnExtra').disabled = fut || !SAMPLE;
   $('whoopFileWrap').style.pointerEvents = fut ? 'none' : '';
@@ -1789,7 +1892,7 @@ function renderPlan(){
 
 function render(){
   renderNav(); renderHead(); renderProgreso(); renderMacros(); renderComidas(); renderGym();
-  renderHabitos(); renderWhoop(); renderExtras(); renderMetricasDia();
+  renderHabitos(); renderWhoop(); renderExtras(); renderMetricasDia(); renderComposicion();
   if (!$('vReto').hidden) renderReto();
   if (!$('vSem').hidden){ renderSemana(); renderRuta(); }
   if (!$('vPlan').hidden) renderPlan();
@@ -1901,6 +2004,15 @@ $('btnWeight').onclick = () => {
   $('inWeight').value = '';
 };
 $('inWeight').addEventListener('keydown', e => { if (e.key === 'Enter') $('btnWeight').click(); });
+
+$('btnComp').onclick = () => {
+  const g = parseFloat($('inGrasa').value), v = parseFloat($('inVisc').value);
+  if (!(g > 3 && g < 70)) return;
+  const comp = {...(dia.comp || {}), grasa: g};
+  if (v > 0 && v < 40) comp.visceral = v;
+  guardar({comp});
+  $('inGrasa').value = ''; $('inVisc').value = '';
+};
 
 $('btnCintura').onclick = () => {
   const v = parseFloat($('inCintura').value);
