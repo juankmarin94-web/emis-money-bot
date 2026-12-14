@@ -2032,87 +2032,125 @@
   }
  },
  "semana": {
-  "entreno": [
-   {
-    "comidas": [
-     "b4",
-     "l7",
-     "d8"
-    ],
-    "snacks": [
-     "s4",
-     "s5"
-    ]
-   },
-   {
-    "comidas": [
-     "b3",
-     "l2",
-     "d5"
-    ],
-    "snacks": [
-     "s2",
-     "s3"
-    ]
-   },
-   {
-    "comidas": [
-     "b4",
-     "l5",
-     "d6"
-    ],
-    "snacks": [
-     "s1",
-     "s2"
-    ]
-   },
-   {
-    "comidas": [
-     "b2",
-     "l2",
-     "d7"
-    ],
-    "snacks": [
-     "s1",
-     "s2"
-    ]
-   }
-  ],
-  "descanso": [
-   {
-    "comidas": [
-     "b5",
-     "l6",
-     "d3"
-    ],
-    "snacks": [
-     "s2",
-     "s4"
-    ]
-   },
-   {
-    "comidas": [
-     "b1",
-     "l7",
-     "d2"
-    ],
-    "snacks": [
-     "s3",
-     "s4"
-    ]
-   },
-   {
-    "comidas": [
-     "b8",
-     "l3",
-     "d1"
-    ],
-    "snacks": [
-     "s1",
-     "s4"
-    ]
-   }
-  ]
+  "Lunes": {
+   "tipo": "entreno",
+   "ids": [
+    "b4",
+    "l7",
+    "s4",
+    "s5",
+    "d8"
+   ],
+   "total": [
+    1779,
+    165,
+    185,
+    36,
+    50
+   ]
+  },
+  "Martes": {
+   "tipo": "entreno",
+   "ids": [
+    "b3",
+    "l2",
+    "s2",
+    "s3",
+    "d5"
+   ],
+   "total": [
+    1843,
+    164,
+    150,
+    60,
+    41
+   ]
+  },
+  "Miércoles": {
+   "tipo": "descanso",
+   "ids": [
+    "b5",
+    "l6",
+    "s2",
+    "s4",
+    "d3"
+   ],
+   "total": [
+    1843,
+    175,
+    159,
+    49,
+    34
+   ]
+  },
+  "Jueves": {
+   "tipo": "entreno",
+   "ids": [
+    "b4",
+    "l5",
+    "s1",
+    "s2",
+    "d6"
+   ],
+   "total": [
+    1801,
+    172,
+    165,
+    43,
+    41
+   ]
+  },
+  "Viernes": {
+   "tipo": "entreno",
+   "ids": [
+    "b2",
+    "l2",
+    "s1",
+    "s2",
+    "d7"
+   ],
+   "total": [
+    1930,
+    166,
+    159,
+    62,
+    40
+   ]
+  },
+  "Sábado": {
+   "tipo": "descanso",
+   "ids": [
+    "b1",
+    "l7",
+    "s3",
+    "s4",
+    "d2"
+   ],
+   "total": [
+    1927,
+    186,
+    169,
+    51,
+    31
+   ]
+  },
+  "Domingo": {
+   "tipo": "descanso",
+   "ids": [
+    "b8",
+    "l3",
+    "s1",
+    "s4",
+    "d1"
+   ],
+   "total": [
+    1791,
+    165,
+    162,
+    43,
+    34
+   ]
+  }
  },
  "preferencias": {
   "vegetariano": true,

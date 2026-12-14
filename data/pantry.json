@@ -296,6 +296,50 @@
   "Mozzarella light": [
    250,
    "bloque de 250 g"
+  ],
+  "Cebolla y pimentón congelados": [
+   500,
+   "bolsa de 500 g"
+  ],
+  "Brócoli congelado": [
+   500,
+   "bolsa de 500 g"
+  ],
+  "Arroz precocido en bolsa": [
+   250,
+   "pouch de 250 g"
+  ],
+  "Quorn trozos tipo pollo": [
+   300,
+   "bolsa de 300 g"
+  ],
+  "Schnitzel Plantein": [
+   300,
+   "caja de 300 g"
+  ],
+  "Wrap Mission wholegrain": [
+   512,
+   "paquete de 8"
+  ],
+  "Aceite en espray (1 s)": [
+   200,
+   "lata de 200 ml"
+  ],
+  "Salsa de pizza Leggo's": [
+   400,
+   "frasco de 400 g"
+  ],
+  "Yogur griego Farmers Union": [
+   500,
+   "tarro de 500 g"
+  ],
+  "Tofu frito en bolsa (puffs)": [
+   150,
+   "bolsa de 150 g"
+  ],
+  "Tofu de huevo en rollo": [
+   150,
+   "rollo de 150 g"
   ]
  },
  "_marcas_coles": {
@@ -319,7 +363,10 @@
    "Coles Free Range Eggs, docena 700 g",
    ""
   ],
-  "Clara de huevo": "Farm Pride Frozen Egg Whites (bolsa con pico) — la que ya tienes",
+  "Clara de huevo": [
+   "Farm Pride Frozen Egg Whites (bolsa con pico)",
+   "la que ya tienes"
+  ],
   "Tofu firme": [
    "Coles Firm Tofu 450 g",
    "o el Macro de Woolies que ya compraste"
@@ -360,7 +407,10 @@
    "Coles Baby Spinach 280 g",
    "bolsa, sección de ensaladas"
   ],
-  "Espinaca congelada": "Coles Frozen Chopped Spinach 250 g",
+  "Espinaca congelada": [
+   "Coles Frozen Chopped Spinach 500 g",
+   ""
+  ],
   "Brócoli": [
    "suelto, por kilo",
    ""
@@ -525,7 +575,10 @@
    "Sary arepas 600 g",
    "tienda latina"
   ],
-  "Passata de tomate": "Coles Italian Passata 700 g — la que ya tienes",
+  "Passata de tomate": [
+   "Coles Italian Passata 700 g",
+   "la que ya tienes"
+  ],
   "Pasta de tomate": [
    "Leggo's Tomato Paste 140 g",
    ""
@@ -586,7 +639,10 @@
    "Masterfoods",
    "toda la línea está en Coles, frascos de 25-50 g"
   ],
-  "YoPRO": "Danone YoPRO 15 g Protein 160 g — el que ya tienes",
+  "YoPRO": [
+   "Danone YoPRO 15 g Protein 160 g",
+   "el que ya tienes"
+  ],
   "Tortilla de maíz": [
    "Mission Corn Tortillas 300 g",
    "pasillo mexicano"
@@ -599,15 +655,46 @@
    "Perfect Italiano Mozzarella 250 g",
    ""
   ],
-  "Cebolla y pimentón congelados": "Coles Frozen Diced Onion 500 g + Coles Frozen Sliced Capsicum Strips 500 g",
-  "Brócoli congelado": "Coles Frozen Broccoli Florets 500 g",
-  "Arroz precocido en bolsa": "SunRice Jasmine Microwave Rice 250 g (pouch)",
-  "Tofu frito en bolsa (puffs)": "Unigreen Fried Bean Curd (bolsa naranja, congelador) — el que ya tienes",
-  "Tofu de huevo en rollo": "Unigreen Egg Tofu en rollo 150 g — el que ya tienes",
-  "Yogur griego Farmers Union": "Farmers Union Greek Style High Protein No Added Sugar 500 g",
-  "Salsa de pizza Leggo's": "Leggo's Pizza Sauce Garlic Onion & Herbs 400 g",
-  "Schnitzel Plantein": "Plantein Plant-Based Schnitzels 300 g (congelador)",
-  "Quorn trozos tipo pollo": "Quorn Meat-Free Chicken Pieces 300 g — NO está en Coles: FoodWorks ($6.99) o Drakes"
+  "Cebolla y pimentón congelados": [
+   "Coles Frozen Diced Onion 500 g + Coles Frozen Sliced Capsicum Strips 500 g",
+   ""
+  ],
+  "Brócoli congelado": [
+   "Coles Frozen Broccoli Florets 500 g",
+   ""
+  ],
+  "Arroz precocido en bolsa": [
+   "SunRice Jasmine Microwave Rice 250 g (pouch)",
+   ""
+  ],
+  "Tofu frito en bolsa (puffs)": [
+   "Unigreen Fried Bean Curd (bolsa naranja, congelador)",
+   "el que ya tienes"
+  ],
+  "Tofu de huevo en rollo": [
+   "Unigreen Egg Tofu en rollo 150 g",
+   "el que ya tienes"
+  ],
+  "Yogur griego Farmers Union": [
+   "Farmers Union Greek Style High Protein No Added Sugar 500 g",
+   ""
+  ],
+  "Salsa de pizza Leggo's": [
+   "Leggo's Pizza Sauce Garlic Onion & Herbs 400 g",
+   ""
+  ],
+  "Schnitzel Plantein": [
+   "Plantein Plant-Based Schnitzels 300 g (congelador)",
+   ""
+  ],
+  "Quorn trozos tipo pollo": [
+   "Quorn Meat-Free Chicken Pieces 300 g",
+   "NO está en Coles: FoodWorks ($6.99) o Drakes"
+  ],
+  "Wrap Mission wholegrain": [
+   "Mission Wholegrain Wraps, paquete de 8",
+   "pasillo de pan"
+  ]
  },
  "_nota_marcas": "Nombres y tamaños cambian cada temporada: guíate por la descripción, no por el nombre exacto. La marca propia de Coles suele ser la más barata y sirve igual en todo lo básico."
 }

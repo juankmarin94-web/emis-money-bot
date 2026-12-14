@@ -14,7 +14,8 @@ from collections import defaultdict
 YOGURT = {"Leche descremada": 1670, "Leche en polvo descremada": 125}
 
 SECCIONES = [
- ("Lácteos y proteína", ["Cottage alto en proteína", "Leche descremada",
+ ("Lácteos y proteína", ["Yogur griego Farmers Union", "Tofu frito en bolsa (puffs)",
+   "Tofu de huevo en rollo", "Cottage alto en proteína", "Leche descremada",
    "Leche en polvo descremada", "Proteína en polvo", "Huevo entero", "Clara de huevo",
    "Tofu firme", "Tempeh", "Carne vegetal molida", "Queso cheddar light",
    "Parmesano", "Ricotta light", "Mozzarella light", "Crema light", "YoPRO"]),
@@ -22,15 +23,19 @@ SECCIONES = [
    "Habichuela", "Coliflor", "Pimentón", "Cebolla", "Cebolla larga", "Apio", "Pepino",
    "Papa", "Camote", "Maíz tierno", "Limón", "Aguacate"]),
  ("Fruta", ["Banana", "Manzana", "Mango", "Naranja", "Plátano maduro", "Sandía"]),
- ("Congelados", ["Berries congelados", "Edamame congelado", "Espinaca congelada"]),
- ("Legumbres y granos", ["Lentejas rojas secas", "Lentejas cafés secas",
+ ("Congelados", ["Berries congelados", "Edamame congelado", "Espinaca congelada",
+   "Cebolla y pimentón congelados", "Brócoli congelado",
+   "Quorn trozos tipo pollo", "Schnitzel Plantein"]),
+ ("Legumbres y granos", ["Arroz precocido en bolsa", "Wrap Mission wholegrain",
+   "Lentejas rojas secas", "Lentejas cafés secas",
    "Frijol rojo seco", "Frijoles negros secos", "Frijol rojo de lata",
    "Frijoles negros de lata", "Garbanzos de lata", "Lentejas de lata",
    "Arroz basmati crudo", "Arroz arborio crudo", "Arroz jazmín crudo",
    "Pasta cruda", "Avena en hojuelas", "Granola", "Pan integral", "Tostada integral",
    "Weet-Bix", "Harina PAN", "Arepa casera (Harina PAN)", "Arepa Sary con queso",
    "Tortilla de maíz"]),
- ("Despensa", ["Mantequilla de maní", "Almendras", "Marañones", "Aceite de oliva",
+ ("Despensa", ["Aceite en espray (1 s)", "Salsa de pizza Leggo's",
+   "Mantequilla de maní", "Almendras", "Marañones", "Aceite de oliva",
    "Pasta de tomate", "Pasta de curry rojo", "Leche de coco light", "Salsa de soya",
    "Passata de tomate", "Dolmio", "Salsa mild", "Hummus", "Chocolate 85%",
    "Semillas de chía", "Cacao en polvo",
@@ -60,13 +65,9 @@ def calcular():
     for insumo, por_kg in YOGURT.items():
         pide[insumo] += yog / 1000 * por_kg
 
-    # 3. la espinaca de los platos cocidos se compra congelada: mitad de precio y no se marchita
-    COCIDAS = {"b1","b5","d1","d2","d4","d5","d7","l1"}
-    cocida = sum(g for v in semana.values() for rid in v["ids"] if rid in COCIDAS
-                   for n, g in recetas[rid]["ing"] if n == "Espinaca")
-    if cocida:
-        pide["Espinaca"] -= cocida
-        pide["Espinaca congelada"] = cocida
+    # 3. Las recetas ya piden "Espinaca congelada" por su nombre donde va cocida.
+    # La traducción automática que había aquí sobraba y además se habría comido
+    # las dos ensaladas crudas (el wrap y el schnitzel), que sí llevan fresca.
 
     # 4. restar lo que hay en casa
     comprar, tengo, sin_medir = {}, [], []
