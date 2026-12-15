@@ -2029,6 +2029,86 @@
    "c": 26,
    "f": 7,
    "fib": 16
+  },
+  "l8": {
+   "n": "Arroz mexicano con Quorn",
+   "g": "l",
+   "min": 9,
+   "kcal": 544,
+   "p": 46,
+   "c": 61,
+   "f": 9,
+   "fib": 21,
+   "ing": [
+    [
+     "Quorn trozos tipo pollo",
+     100
+    ],
+    [
+     "Arroz precocido en bolsa",
+     40
+    ],
+    [
+     "Frijoles negros de lata",
+     200
+    ],
+    [
+     "Salsa mild",
+     50
+    ],
+    [
+     "Maíz tierno",
+     25
+    ],
+    [
+     "Cottage alto en proteína",
+     90
+    ],
+    [
+     "Queso cheddar light",
+     10
+    ],
+    [
+     "Aceite en espray (1 s)",
+     1
+    ]
+   ],
+   "esp": [],
+   "pasos": [
+    {
+     "d": "sarten",
+     "t": "SARTÉN con un segundo de espray, bien caliente: el Quorn congelado tal cual, 5 min sin moverlo mucho. Sal al final, 1 pizca."
+    },
+    {
+     "d": "micro",
+     "t": "MICROONDAS mientras tanto: el arroz de bolsa 90 segundos. Encima los frijoles escurridos, la salsa y el maíz, otros 2 min."
+    },
+    {
+     "d": "sinfuego",
+     "t": "El Quorn del sartén encima del arroz. Cottage y cheddar AL SERVIR, en frío."
+    }
+   ],
+   "coc": {
+    "donde": "sarten",
+    "texto": "Sartén + Microondas",
+    "aparatos": [
+     "sarten",
+     "micro"
+    ]
+   },
+   "cond": [
+    {
+     "n": "Sal",
+     "g": 1,
+     "m": "1 pizca"
+    }
+   ],
+   "tanda": {
+    "max_porciones": 1,
+    "nevera_dias": 0,
+    "congela": false,
+    "nota": "El Quorn recalentado queda chicloso. Este se hace y se come."
+   }
   }
  },
  "semana": {
