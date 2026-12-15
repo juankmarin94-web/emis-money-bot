@@ -674,11 +674,11 @@
    "fib": 1.5
   },
   "Quorn trozos tipo pollo": {
-   "kcal": 108,
-   "p": 14.5,
-   "c": 4.5,
-   "f": 3.0,
-   "fib": 5.5
+   "kcal": 97,
+   "p": 14.8,
+   "c": 1.3,
+   "f": 1.9,
+   "fib": 7.6
   },
   "Schnitzel Plantein": {
    "kcal": 200,
@@ -703,7 +703,6 @@
   }
  },
  "_sin_verificar": [
-  "Quorn trozos tipo pollo",
   "Salsa de pizza Leggo's",
   "Schnitzel Plantein",
   "Yogur griego Farmers Union"
