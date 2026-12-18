@@ -700,6 +700,13 @@
    "c": 5.5,
    "f": 4.3,
    "fib": 0.0
+  },
+  "Sopa de ahuyama casera": {
+   "kcal": 38,
+   "p": 1.0,
+   "c": 7.5,
+   "f": 0.5,
+   "fib": 1.3
   }
  },
  "_sin_verificar": [
@@ -707,5 +714,9 @@
   "Schnitzel Plantein",
   "Yogur griego Farmers Union"
  ],
- "_nota_verificar": "Estos cuatro NO salen del panel de su paquete: son valores del fabricante o del frente de la caja. Cuando llegue la foto del panel se corrigen y se recalculan todas las recetas que los usan."
+ "_nota_verificar": "Estos cuatro NO salen del panel de su paquete: son valores del fabricante o del frente de la caja. Cuando llegue la foto del panel se corrigen y se recalculan todas las recetas que los usan.",
+ "_estimados_caseros": [
+  "Sopa de ahuyama casera"
+ ],
+ "_nota_caseros": "Comida de casa: no tiene panel que leer nunca. El número es una estimación de un plato de ahuyama con cebolla. Si lleva crema de leche, leche de coco o bastante papa, sube fácil a 70 kcal/100 g."
 }

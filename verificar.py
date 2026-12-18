@@ -61,6 +61,7 @@ CLAVES = {
  "Tofu frito en bolsa (puffs)": ["tofu frito", "puffs"],
  "Tofu de huevo en rollo": ["tofu de huevo"],
  "Aceite en espray (1 s)": ["espray", "aceite"],
+ "Sopa de ahuyama casera": ["sopa", "ahuyama"],
 }
 # Palabras que, si aparecen en un paso, obligan a que el ingrediente esté en la lista.
 REVERSO = {
